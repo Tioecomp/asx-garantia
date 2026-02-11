@@ -1,0 +1,2825 @@
+{
+  "categories": [
+    {
+      "name": "BATERIA",
+      "slug": "bateria",
+      "productCount": 4,
+      "products": [
+        {
+          "code": "ASX8316",
+          "description": "BATERIA CR2016 - 3V",
+          "unit": "UND"
+        },
+        {
+          "code": "ASX8323",
+          "description": "BATERIA A23 - 12V",
+          "unit": "UND"
+        },
+        {
+          "code": "ASX8325",
+          "description": "BATERIA CR2025 - 3V",
+          "unit": "UND"
+        },
+        {
+          "code": "ASX8332",
+          "description": "BATERIA CR2032 - 3V",
+          "unit": "UND"
+        }
+      ]
+    },
+    {
+      "name": "CHICOTE",
+      "slug": "chicote",
+      "productCount": 104,
+      "products": [
+        {
+          "code": "ASX8423",
+          "description": "CHICOTE 5V LANTERNA GUERRA / RANDON / LIBRELATO - CX05.7760",
+          "unit": "UND"
+        },
+        {
+          "code": "ASX8424",
+          "description": "CHICOTE 2V SELADO - CX02.7731",
+          "unit": "UND"
+        },
+        {
+          "code": "ASX8425",
+          "description": "CHICOTE LANTERNA 7V SCANIA / MB / VOLVO FÊMEA - CX07.7665",
+          "unit": "UND"
+        },
+        {
+          "code": "ASX8426",
+          "description": "CHICOTE 7 VIAS VERDE - DIREITO",
+          "unit": "UND"
+        },
+        {
+          "code": "ASX8427",
+          "description": "CHICOTE 7 VIAS AMARELO - ESQUERDO",
+          "unit": "UND"
+        },
+        {
+          "code": "ASX8428",
+          "description": "CHICOTE REPARO 5 VIAS - CX05.9760",
+          "unit": "UND"
+        },
+        {
+          "code": "ASX8429",
+          "description": "CHICOTE 2V BOMBA COMBUSTÍVEL UNIVERSAL - CX02.5114",
+          "unit": "UND"
+        },
+        {
+          "code": "ASX8430",
+          "description": "CHICOTE SOQUETE FAROL LÂMPADA H4 - CX03.7090A",
+          "unit": "UND"
+        },
+        {
+          "code": "ASX8431",
+          "description": "CHICOTE RELE 5 PINOS - CX05.7595",
+          "unit": "UND"
+        },
+        {
+          "code": "ASX8432",
+          "description": "CHICOTE SOQUETE FAROL LÂMPADA H7 - CX03.7140",
+          "unit": "UND"
+        },
+        {
+          "code": "ASX8433",
+          "description": "CHICOTE SOQUETE T10 - CX02.7493",
+          "unit": "UND"
+        },
+        {
+          "code": "ASX8434",
+          "description": "CHICOTE 6V SELADO LANTERNA GUERRA / RANDON / LIBRELATO - CX06.5208",
+          "unit": "UND"
+        },
+        {
+          "code": "ASX8435",
+          "description": "CHICOTE 7V SCANIA MACHO - CX07.9665",
+          "unit": "UND"
+        },
+        {
+          "code": "ASX8436",
+          "description": "CHICOTE REPARO 2V H11 - CX02.7179",
+          "unit": "UND"
+        },
+        {
+          "code": "ASX8437",
+          "description": "CHICOTE REPARO 2V PORTA FÊMEA - CX02.7799",
+          "unit": "UND"
+        },
+        {
+          "code": "ASX8438",
+          "description": "CHICOTE REPARO 4V - CX04.7664",
+          "unit": "UND"
+        },
+        {
+          "code": "ASX8439",
+          "description": "CHICOTE REPARO 4V - CX04.7734",
+          "unit": "UND"
+        },
+        {
+          "code": "ASX8442",
+          "description": "CHICOTE REPARO PISCA DIANT 6V FÊMEA - CX06.5970",
+          "unit": "UND"
+        },
+        {
+          "code": "ASX8443",
+          "description": "CHICOTE SENSOR TEMPERATURA 2V - CX02.7743",
+          "unit": "UND"
+        },
+        {
+          "code": "ASX8444",
+          "description": "CHICOTE 3V SENSOR POSIÇÃO BORBOLETA TPS - CX03.7741",
+          "unit": "UND"
+        },
+        {
+          "code": "ASX8445",
+          "description": "CHICOTE FUSÍVEL COM TAMPA FIXAÇÃO VEDADO - CX02.8541",
+          "unit": "UND"
+        },
+        {
+          "code": "ASX8446",
+          "description": "CHICOTE REPARO ALTERNADOR 5V - CX05.7599",
+          "unit": "UND"
+        },
+        {
+          "code": "ASX8447",
+          "description": "CHICOTE REPARO FAROL 10V - CX10.7780",
+          "unit": "UND"
+        },
+        {
+          "code": "ASX8448",
+          "description": "CHICOTE 7V DA LANTERNA TRASEIRA MB ACTROS - CX07.5659",
+          "unit": "UND"
+        },
+        {
+          "code": "ASX8449",
+          "description": "CHICOTE RADIO 16 VIAS UNIVERSAL FÊMEA - CX16.7606",
+          "unit": "UND"
+        },
+        {
+          "code": "ASX8450",
+          "description": "CHICOTE PORTA FUSÍVEL 1.5MM - CX02.7198",
+          "unit": "UND"
+        },
+        {
+          "code": "ASX8451",
+          "description": "CHICOTE PORTA FUSÍVEL 2.5MM - CX02.7198A",
+          "unit": "UND"
+        },
+        {
+          "code": "ASX8452",
+          "description": "CHICOTE ALTERNADOR E SENSOR PRESSÃO DO OLEO – VW 1 VIA  FEMEA - CX01.5111",
+          "unit": "UND"
+        },
+        {
+          "code": "ASX8453",
+          "description": "CHICOTE REPARO INTERRUPTOR DE OLEO 1 VIA - CX01.5282",
+          "unit": "UND"
+        },
+        {
+          "code": "ASX8454",
+          "description": "CHICOTE REPARO SENSOR DE OLEO 1 VIA - CX01.7746",
+          "unit": "UND"
+        },
+        {
+          "code": "ASX8455",
+          "description": "CHICOTE REPARO SENSOR TEMPERATURA 1 VIAS - CX01.7885",
+          "unit": "UND"
+        },
+        {
+          "code": "ASX8456",
+          "description": "CHICOTE REPARO BOBINA DE IGNIÇÃO 2 VIAS - CX02.5377",
+          "unit": "UND"
+        },
+        {
+          "code": "ASX8457",
+          "description": "CHICOTE REGULADOR DE VOLTAGEM E ALTERNADOR VW 2 VIAS - CX02.5705",
+          "unit": "UND"
+        },
+        {
+          "code": "ASX8458",
+          "description": "CHICOTE REGULADOR DE VOLTAGEM -  BUZINA VW 2 VIAS - CX02.5708",
+          "unit": "UND"
+        },
+        {
+          "code": "ASX8459",
+          "description": "CHICOTE BICO INJETOR / SENSOR DE TEMP./ SENSOR CARROCERIA / FLANGE BOMBA DE COMB./ REGULADOR DE VOLT. ALTERN./ DETONAÇAO ARLA 2 VIAS - CX02.5709",
+          "unit": "UND"
+        },
+        {
+          "code": "ASX8460",
+          "description": "CHICOTE REPARO RESERVATORIO DE AGUA VW   2 VIAS - CX02.5722",
+          "unit": "UND"
+        },
+        {
+          "code": "ASX8461",
+          "description": "CHICOTE PORTA FUSIVEL LAMINA MAX FIO 4.0 - FEMEA 2 VIAS - CX02.7197",
+          "unit": "UND"
+        },
+        {
+          "code": "ASX8462",
+          "description": "CHICOTE SENSOR DE BOMBA DAGUA/ TEMPERATURA/LIMPADOR DE PARABRISAS 2 VIAS - CX02.7663",
+          "unit": "UND"
+        },
+        {
+          "code": "ASX8463",
+          "description": "CHICOTE SENSOR PRESSÃO OLEO SCANIA K112-T14 – MERCEDES BENZ MODERNO – 2 VIAS - CX02.7681",
+          "unit": "UND"
+        },
+        {
+          "code": "ASX8464",
+          "description": "CHICOTE BAIONETA /BUZINA / LANTERNA / INTERRUP. CEBOLINHA / FREIOS / COMPRESSOR / FILTROS / LIGAÇÕES DO MOTOR 2 VIAS FEMEA - CX02.7687",
+          "unit": "UND"
+        },
+        {
+          "code": "ASX8465",
+          "description": "CHICOTE CEBOLÃO DO RADIADOR – AR CONDICIONADO 2 VIAS - CX02.7705",
+          "unit": "UND"
+        },
+        {
+          "code": "ASX8466",
+          "description": "CHICOTE REPARO SENSOR LUZ DE RE ONIBUS - ELETROVENTOINHA - CAMINHÃO 2 VIAS - CX02.7707",
+          "unit": "UND"
+        },
+        {
+          "code": "ASX8467",
+          "description": "CHICOTE REPARO ELETROVENTILADOR 2 VIAS - CX02.7725",
+          "unit": "UND"
+        },
+        {
+          "code": "ASX8468",
+          "description": "CHICOTE ELETROVENTILADOR DO RADIADOR 2 VIAS - CX02.7728",
+          "unit": "UND"
+        },
+        {
+          "code": "ASX8469",
+          "description": "CHICOTE SENSOR DE TEMPERATURA 2 VIAS - CX02.7745",
+          "unit": "UND"
+        },
+        {
+          "code": "ASX8470",
+          "description": "CHICOTE REPARO BOMBA DE COMBUSTIVEL 2 VIAS - CX02.7756",
+          "unit": "UND"
+        },
+        {
+          "code": "ASX8471",
+          "description": "CHICOTE REPARO SENSOR TEMP. AR CORD GM-MOTO CONEXAO DA BOBINA COMET MIRAGE 250 - CX02.7770",
+          "unit": "UND"
+        },
+        {
+          "code": "ASX8472",
+          "description": "CHICOTE VENTOINHA/ LAMPADA HB4 2 VIAS - CX02.7771",
+          "unit": "UND"
+        },
+        {
+          "code": "ASX8473",
+          "description": "CHICOTE LAMPADA HB3 (9005) 2 VIAS - CX02.7774",
+          "unit": "UND"
+        },
+        {
+          "code": "ASX8474",
+          "description": "CHICOTE REPARO FAROL DE MILHA E BAIXO 2 VIAS - CX02.7775",
+          "unit": "UND"
+        },
+        {
+          "code": "ASX8475",
+          "description": "CHICOTE INTERRUPTOR LUZ RÉ / SENSOR DE TEMPERATUA 2 VIAS - CX02.7798",
+          "unit": "UND"
+        },
+        {
+          "code": "ASX8476",
+          "description": "CHICOTE REPARO SENDOR DA RE 2 VIAS - CX02.7846",
+          "unit": "UND"
+        },
+        {
+          "code": "ASX8477",
+          "description": "CHICOTE CONECTOR RESERVATORIO 2 VIAS - CX02.7877",
+          "unit": "UND"
+        },
+        {
+          "code": "ASX8478",
+          "description": "CHICOTE BULLDOG 2 VIAS - CX02.7879",
+          "unit": "UND"
+        },
+        {
+          "code": "ASX8479",
+          "description": "CHICOTE SENSOR TEMPERATURA-LANTERNA DIANTEIRA-FAROL MILHA-TRAVA ELETRICA-ALTO FALANTE -VALVULA SOLENOIDE 2 VIAS - CX02.7886",
+          "unit": "UND"
+        },
+        {
+          "code": "ASX8480",
+          "description": "CHICOTE REPARO BICO INJETOR 2 VIAS - CX02.9731",
+          "unit": "UND"
+        },
+        {
+          "code": "ASX8481",
+          "description": "CHICOTE CONECTOR ALTO FALANTE 2 VIAS MACHO - CX02.9886",
+          "unit": "UND"
+        },
+        {
+          "code": "ASX8482",
+          "description": "CHICOTE SENSOR POSIÇÃO BORBOLETA E DIAGNOSTICO MAGNETI MARELLI 3 VIAS - CX03.7735",
+          "unit": "UND"
+        },
+        {
+          "code": "ASX8483",
+          "description": "CHICOTE PARA DISTRIBUIDOR LINHA 3 VIAS - CX03.7791",
+          "unit": "UND"
+        },
+        {
+          "code": "ASX8484",
+          "description": "CHICOTE SENSOR ROTAÇÃO E DETONAÇÃO- SENSOR MAP-  SENSOR DE VELOCIDADE – SENSOR DE TEMPERATURA 3 VIAS - CX03.7880",
+          "unit": "UND"
+        },
+        {
+          "code": "ASX8485",
+          "description": "CHICOTE REPARO FLANGE BOMBA COMBUSTIVEL 4 VIAS - CX04.5090",
+          "unit": "UND"
+        },
+        {
+          "code": "ASX8486",
+          "description": "CHICOTE SENSOR DE TEMPERATURA /CILINFRO MESTRE/REPARO FAROL 4 VIAS - CX04.5767",
+          "unit": "UND"
+        },
+        {
+          "code": "ASX8487",
+          "description": "CHICOTE REPARO DA SONDA LAMBDA 4 VIAS - CX04.7753",
+          "unit": "UND"
+        },
+        {
+          "code": "ASX8488",
+          "description": "CHICOTE BOBINA DE IGNIÇÃO – SONDA LAMBDA 4 VIAS - CX04.7789",
+          "unit": "UND"
+        },
+        {
+          "code": "ASX8489",
+          "description": "CHICOTE BOMBA DE COMBUSTIVEL FORD 5 x 4 FIOS - CX05.5058",
+          "unit": "UND"
+        },
+        {
+          "code": "ASX8491",
+          "description": "CHICOTE REP MEDIDOR DE FLUXO AR CONEXAO COLETOR - ADMISSAO INTEGRADO - MEDIDOS DE MASSA DE AR 5 VIAS - CX05.7881",
+          "unit": "UND"
+        },
+        {
+          "code": "ASX8492",
+          "description": "CHICOTE 3V REPARO MODULO INJECAO ELETRONICA VW CAMINHAO CONSTELLATION FEMEA - 5976 - CX03.5976",
+          "unit": "UND"
+        },
+        {
+          "code": "ASX8493",
+          "description": "CHICOTE BOMBA DE COMBUSTIVEL RENAULT- PEUGEOT – 6 VIAS – FEMEA - CX06.5107",
+          "unit": "UND"
+        },
+        {
+          "code": "ASX8494",
+          "description": "CHICOTE REPARO PISCA DIANTEIRO 6 VIAS FEMEA - CX06.5970",
+          "unit": "UND"
+        },
+        {
+          "code": "ASX8495",
+          "description": "CHICOTE REPARO FAROL 10 VIAS - CX10.7710",
+          "unit": "UND"
+        },
+        {
+          "code": "ASX8497",
+          "description": "CHICOTE 4V REPARO SENSOR DE FLUXO MASSA DE AR - CX04.7742",
+          "unit": "UND"
+        },
+        {
+          "code": "ASX8498",
+          "description": "CHICOTE 4V REPARO CAMINHAO/ONIBUS/AGRIOLA/LINHA DEUTSCH FEMEA - 5447 - CX04.5447",
+          "unit": "UND"
+        },
+        {
+          "code": "ASX8499",
+          "description": "CHICOTE 4V REPARO CAMINHAO/ONIBUS/AGRIOLA/LINHA DEUTSCH MACHO - 9447 - CX04.9447",
+          "unit": "UND"
+        },
+        {
+          "code": "ASX8500",
+          "description": "CHICOTE 8V REPARO DOSADOR SISTEMA ARLA 32 - BOMBA ADBLUE MODERNA MB FEMEA - 60CM - 5323 - CX08.5323",
+          "unit": "UND"
+        },
+        {
+          "code": "ASX8501",
+          "description": "CHICOTE 12V REPARO ARLA / FAROL SCANIA SERIE 6 NTG - 5592 - CX12.5592",
+          "unit": "UND"
+        },
+        {
+          "code": "ASX8502",
+          "description": "CHICOTE SONDA LAMBDA 1 VIA - CX01.5017",
+          "unit": "UND"
+        },
+        {
+          "code": "ASX8503",
+          "description": "CHICOTE SOQUETE LAMPADA H1 - CX01.9140",
+          "unit": "UND"
+        },
+        {
+          "code": "ASX8504",
+          "description": "CHICOTE REP SENSOR CINTO SEG ÔNIBUS / EMPILHADEIRA / SENS ÓLEO / BICO PULVERIZADOR 2 VIAS - CX02.5130",
+          "unit": "UND"
+        },
+        {
+          "code": "ASX8505",
+          "description": "CHICOTE REPARO BOBINA IGNIÇÃO 2 VIAS - CX02.5277",
+          "unit": "UND"
+        },
+        {
+          "code": "ASX8506",
+          "description": "CHICOTE REPARO BICO INJETOR / INTERRUPTOR OLEO 2 VIAS - CX02.5355",
+          "unit": "UND"
+        },
+        {
+          "code": "ASX8507",
+          "description": "CHICOTE REPARO SENSOR ESTACIONAMENTO (AIRBAG) FEMEA 2 VIAS - CX02.5473",
+          "unit": "UND"
+        },
+        {
+          "code": "ASX8508",
+          "description": "CHICOTE BICO INJETOR HONDA - CX02.5712",
+          "unit": "UND"
+        },
+        {
+          "code": "ASX8509",
+          "description": "CHICOTE REPARO BICO INJETOR / BUZINA - CX02.5713",
+          "unit": "UND"
+        },
+        {
+          "code": "ASX8511",
+          "description": "CHICOTE REPARO SENSOR TEMPERATURA AGUA 2 VIAS - CX02.7890",
+          "unit": "UND"
+        },
+        {
+          "code": "ASX8512",
+          "description": "CHICOTE REPARO INJETADO 2 VIAS FIO 1,5MM - CX02.8531-1.5",
+          "unit": "UND"
+        },
+        {
+          "code": "ASX8513",
+          "description": "CHICOTE REPARO INJETADO 2 VIAS FIO 2,5MM - CX02.8531-2.5",
+          "unit": "UND"
+        },
+        {
+          "code": "ASX8514",
+          "description": "CHICOTE REPARO INJETADO 2 VIAS FIO 4,0MM - CX02.8531-4.0",
+          "unit": "UND"
+        },
+        {
+          "code": "ASX8515",
+          "description": "CHICOTE REPARO SENSOR CINTO SEGURANÇA / ÓLEO  MACHO 2 VIAS - CX02.9130",
+          "unit": "UND"
+        },
+        {
+          "code": "ASX8516",
+          "description": "CHICOTE REPARO SENSOR ROTAÇÃO VW 3 VIAS - CX03.5326",
+          "unit": "UND"
+        },
+        {
+          "code": "ASX8517",
+          "description": "CHICOTE REPARO ELETROVENTILADOR E RESISTENCIA 3 VIAS - CX03.5711",
+          "unit": "UND"
+        },
+        {
+          "code": "ASX8518",
+          "description": "CHICOTE SENSOR PRESSÃO COLETOR MAP 3 VIAS - CX03.7740M",
+          "unit": "UND"
+        },
+        {
+          "code": "ASX8519",
+          "description": "CHICOTE SONDA LAMBDA FEMEA GM / VW / FORD / RENAULT 3 VIAS - CX03.7761",
+          "unit": "UND"
+        },
+        {
+          "code": "ASX8520",
+          "description": "CHICOTE REPARO SENS POSIÇÃO BORBOLETA TPS / REG VOLTAG ZETEC / REG RETROV VW 3 VIAS - CX03.7887",
+          "unit": "UND"
+        },
+        {
+          "code": "ASX8521",
+          "description": "CHICOTE REPARO BOBINA DE IGNIÇÃO 3 VIAS - CX03.7892",
+          "unit": "UND"
+        },
+        {
+          "code": "ASX8522",
+          "description": "CHICOTE SONDA LAMBDA MACHO GM / VW / FORD / RENAULT 3 VIAS - CX03.9761",
+          "unit": "UND"
+        },
+        {
+          "code": "ASX8523",
+          "description": "CHICOTE REPARO ARLA 4 VIAS - CX04.5420",
+          "unit": "UND"
+        },
+        {
+          "code": "ASX8524",
+          "description": "CHICOTE REPARO FLANGE BOMBA COMBUSTÍVEL 4 VIAS - CX04.5774",
+          "unit": "UND"
+        },
+        {
+          "code": "ASX8525",
+          "description": "CHICOTE REPARO INJETADO 4 VIAS FIO 1,5MM - CX04.8530-1.5",
+          "unit": "UND"
+        },
+        {
+          "code": "ASX8526",
+          "description": "CHICOTE REPARO INJETADO 4 VIAS FIO 2,5MM - CX04.8530-2.5",
+          "unit": "UND"
+        },
+        {
+          "code": "ASX8527",
+          "description": "CHICOTE REPARO INJETADO 4 VIAS FIO 4,0MM - CX04.8530-4.0",
+          "unit": "UND"
+        },
+        {
+          "code": "ASX8528",
+          "description": "CHICOTE REPARO 4VIAS MACHO - CX04.9664",
+          "unit": "UND"
+        },
+        {
+          "code": "ASX8529",
+          "description": "CHICOTE REPARO CAMINHÃO ÔNIBUS AGRÍCOLA LINHA DEUTSCH FEMEA 12 VIAS - CX12.5452",
+          "unit": "UND"
+        },
+        {
+          "code": "ASX8530",
+          "description": "CHICOTE REPARO CAMINHÃO ÔNIBUS AGRÍCOLA LINHA DEUTSCH MACHO 12 VIAS - CX12.9452",
+          "unit": "UND"
+        },
+        {
+          "code": "ASX8531",
+          "description": "CHICOTE SENSOR ARLA - REPARO DO FAROL VOLVO FH 16 VIAS  - CX16.2917",
+          "unit": "UND"
+        }
+      ]
+    },
+    {
+      "name": "FITA LED",
+      "slug": "fita-led",
+      "productCount": 12,
+      "products": [
+        {
+          "code": "ASX8111",
+          "description": "FITA LED 3528 5 METROS - BRANCA - 12V",
+          "unit": "UND"
+        },
+        {
+          "code": "ASX8112",
+          "description": "FITA LED 3528 5 METROS - AZUL - 12V",
+          "unit": "UND"
+        },
+        {
+          "code": "ASX8113",
+          "description": "FITA LED 3528 5 METROS - VERMELHA - 12V",
+          "unit": "UND"
+        },
+        {
+          "code": "ASX8114",
+          "description": "FITA LED 5050 5 METROS - BRANCA - 12V",
+          "unit": "UND"
+        },
+        {
+          "code": "ASX8115",
+          "description": "FITA LED 5050 5 METROS - AZUL - 12V",
+          "unit": "UND"
+        },
+        {
+          "code": "ASX8116",
+          "description": "FITA LED 5050 5 METROS - VERMELHA - 12V",
+          "unit": "UND"
+        },
+        {
+          "code": "ASX8121",
+          "description": "FITA LED 3528 5 METROS - BRANCA - 24V",
+          "unit": "UND"
+        },
+        {
+          "code": "ASX8122",
+          "description": "FITA LED 3528 5 METROS - AZUL - 24V",
+          "unit": "UND"
+        },
+        {
+          "code": "ASX8123",
+          "description": "FITA LED 3528 5 METROS - VERMELHA - 24V",
+          "unit": "UND"
+        },
+        {
+          "code": "ASX8124",
+          "description": "FITA LED 5050 5 METROS - BRANCA - 24V",
+          "unit": "UND"
+        },
+        {
+          "code": "ASX8125",
+          "description": "FITA LED 5050 5 METROS - AZUL - 24V",
+          "unit": "UND"
+        },
+        {
+          "code": "ASX8126",
+          "description": "FITA LED 5050 5 METROS - VERMELHA - 24V",
+          "unit": "UND"
+        }
+      ]
+    },
+    {
+      "name": "GIROLED",
+      "slug": "giroled",
+      "productCount": 9,
+      "products": [
+        {
+          "code": "ASX6051",
+          "description": "GIROLED 24 LED - AMBAR - BIVOLT",
+          "unit": "UND"
+        },
+        {
+          "code": "ASX6052",
+          "description": "GIROLED 24 LED - VERMELHA - BIVOLT",
+          "unit": "UND"
+        },
+        {
+          "code": "ASX6053",
+          "description": "GIROLED 24 LED - AZUL - BIVOLT",
+          "unit": "UND"
+        },
+        {
+          "code": "ASX6054",
+          "description": "GIROLED 24 LED - VERDE - BIVOLT",
+          "unit": "UND"
+        },
+        {
+          "code": "ASX6055",
+          "description": "GIROLED AGRICOLA 60 LED - AMBAR - BIVOLT",
+          "unit": "UND"
+        },
+        {
+          "code": "ASX6056",
+          "description": "GIROLED PREMIUM 60 LED - AMBAR - BIVOLT",
+          "unit": "UND"
+        },
+        {
+          "code": "ASX6057",
+          "description": "GIROLED PREMIUM 60 LED - VERMELHA - BIVOLT",
+          "unit": "UND"
+        },
+        {
+          "code": "ASX6058",
+          "description": "GIROLED PREMIUM 60 LED - AZUL - BIVOLT",
+          "unit": "UND"
+        },
+        {
+          "code": "ASX6061",
+          "description": "GIROLED BARRA 1.2 M MULTIPLAS FUNCOES SMART - BIVOLT",
+          "unit": "UND"
+        }
+      ]
+    },
+    {
+      "name": "KIT FAROL",
+      "slug": "kit-farol",
+      "productCount": 6,
+      "products": [
+        {
+          "code": "ASX4401",
+          "description": "KIT FAROL DE MILHA LED - TOYOTA",
+          "unit": "KIT"
+        },
+        {
+          "code": "ASX4402",
+          "description": "KIT FAROL DE MILHA LED - FIAT",
+          "unit": "KIT"
+        },
+        {
+          "code": "ASX4403",
+          "description": "KIT FAROL DE MILHA LED - DIVERSOS",
+          "unit": "KIT"
+        },
+        {
+          "code": "ASX4410",
+          "description": "KIT FAROL DE MILHA LED - VW G5",
+          "unit": "KIT"
+        },
+        {
+          "code": "ASX4411",
+          "description": "KIT FAROL DE MILHA LED - GM",
+          "unit": "KIT"
+        },
+        {
+          "code": "ASX4421",
+          "description": "KIT FAROL DE MILHA LED PROJETOR TOYOTA 2\" - 12V",
+          "unit": "KIT"
+        }
+      ]
+    },
+    {
+      "name": "LANTERNA",
+      "slug": "lanterna",
+      "productCount": 7,
+      "products": [
+        {
+          "code": "ASX5201",
+          "description": "LANTERNA DE PLACA 6 LED - BIVOLT",
+          "unit": "UND"
+        },
+        {
+          "code": "ASX5307",
+          "description": "LANTERNA TRASEIRA REDONDA 29 LED - BIVOLT",
+          "unit": "UND"
+        },
+        {
+          "code": "ASX5308",
+          "description": "LANTERNA TRASEIRA SOFT MULTIFUNÇÃO - 12V",
+          "unit": "UND"
+        },
+        {
+          "code": "ASX5310",
+          "description": "LANTERNA CARRETINHA SEQUENCIAL MULTIFUNÇÃO - 12V",
+          "unit": "UND"
+        },
+        {
+          "code": "ASX5311",
+          "description": "LANTERNA CARRETINHA SMART MULTIFUNÇÃO - 12V",
+          "unit": "UND"
+        },
+        {
+          "code": "ASX5312",
+          "description": "LANTERNA CARRETINHA REBOQUE MULTIFUNÇÃO - 12V",
+          "unit": "UND"
+        },
+        {
+          "code": "ASX5313",
+          "description": "LANTERNA CARRETINHA STANDARD CRISTAL - 12V",
+          "unit": "UND"
+        }
+      ]
+    },
+    {
+      "name": "LANTERNA DELIMITADORA",
+      "slug": "lanterna-delimitadora",
+      "productCount": 4,
+      "products": [
+        {
+          "code": "ASX5271",
+          "description": "LANTERNA DELIMITADORA LED - AMBAR - BIVOLT",
+          "unit": "UND"
+        },
+        {
+          "code": "ASX5272",
+          "description": "LANTERNA DELIMITADORA LED - BRANCA - BIVOLT",
+          "unit": "UND"
+        },
+        {
+          "code": "ASX5273",
+          "description": "LANTERNA DELIMITADORA LED - VERMELHA - BIVOLT",
+          "unit": "UND"
+        },
+        {
+          "code": "ASX5274",
+          "description": "LANTERNA DELIMITADORA LED - VERDE - BIVOLT",
+          "unit": "UND"
+        }
+      ]
+    },
+    {
+      "name": "LANTERNA LATERAL",
+      "slug": "lanterna-lateral",
+      "productCount": 9,
+      "products": [
+        {
+          "code": "ASX5251",
+          "description": "LANTERNA LATERAL OVAL - AMBAR - BIVOLT",
+          "unit": "UND"
+        },
+        {
+          "code": "ASX5252",
+          "description": "LANTERNA LATERAL OVAL - BRANCA - BIVOLT",
+          "unit": "UND"
+        },
+        {
+          "code": "ASX5253",
+          "description": "LANTERNA LATERAL OVAL - VERMELHA - BIVOLT",
+          "unit": "UND"
+        },
+        {
+          "code": "ASX5261",
+          "description": "LANTERNA LATERAL 3 LED 65MM - AMBAR - BIVOLT",
+          "unit": "UND"
+        },
+        {
+          "code": "ASX5262",
+          "description": "LANTERNA LATERAL 3 LED 65MM - BRANCA - BIVOLT",
+          "unit": "UND"
+        },
+        {
+          "code": "ASX5263",
+          "description": "LANTERNA LATERAL 3 LED 65MM - VERMELHA - BIVOLT",
+          "unit": "UND"
+        },
+        {
+          "code": "ASX5281",
+          "description": "LANTERNA LATERAL 3 LED 85MM - AMBAR - BIVOLT",
+          "unit": "UND"
+        },
+        {
+          "code": "ASX5282",
+          "description": "LANTERNA LATERAL 3 LED 85MM - BRANCA - BIVOLT",
+          "unit": "UND"
+        },
+        {
+          "code": "ASX5283",
+          "description": "LANTERNA LATERAL 3 LED 85MM - VERMELHA - BIVOLT",
+          "unit": "UND"
+        }
+      ]
+    },
+    {
+      "name": "LANTERNA TRASEIRA LED",
+      "slug": "lanterna-traseira-led",
+      "productCount": 21,
+      "products": [
+        {
+          "code": "ASX5302",
+          "description": "LANTERNA TRASEIRA LED UNIVERSAL - BIVOLT",
+          "unit": "UND"
+        },
+        {
+          "code": "ASX5303",
+          "description": "LANTERNA TRASEIRA LED MARMITÃO - BIVOLT",
+          "unit": "UND"
+        },
+        {
+          "code": "ASX5304",
+          "description": "LANTERNA TRASEIRA LED REFIL - BIVOLT",
+          "unit": "UND"
+        },
+        {
+          "code": "ASX5305",
+          "description": "LANTERNA TRASEIRA LED ASX - DIREITA - BIVOLT",
+          "unit": "UND"
+        },
+        {
+          "code": "ASX5306",
+          "description": "LANTERNA TRASEIRA LED MB - BIVOLT",
+          "unit": "UND"
+        },
+        {
+          "code": "ASX5309",
+          "description": "LANTERNA TRASEIRA LED DIAMOND - DIREITA - BIVOLT",
+          "unit": "UND"
+        },
+        {
+          "code": "ASX5315",
+          "description": "LANTERNA TRASEIRA LED ASX - ESQUERDA - BIVOLT",
+          "unit": "UND"
+        },
+        {
+          "code": "ASX5316",
+          "description": "LANTERNA TRASEIRA LED MASTER UNIVERSAL - BIVOLT",
+          "unit": "UND"
+        },
+        {
+          "code": "ASX5317",
+          "description": "LANTERNA TRASEIRA LED MARMITÃO LINHA NEW - BIVOLT",
+          "unit": "UND"
+        },
+        {
+          "code": "ASX5319",
+          "description": "LANTERNA TRASEIRA LED DIAMOND - ESQUERDA - BIVOLT",
+          "unit": "UND"
+        },
+        {
+          "code": "ASX5321",
+          "description": "LANTERNA TRASEIRA LED BOTINHA - DIREITA - BIVOLT",
+          "unit": "UND"
+        },
+        {
+          "code": "ASX5327",
+          "description": "LANTERNA TRASEIRA LED SCANIA NTG - DIREITA - BIVOLT",
+          "unit": "UND"
+        },
+        {
+          "code": "ASX5328",
+          "description": "LANTERNA TRASEIRA LED IVECO - DIREITA - BIVOLT",
+          "unit": "UND"
+        },
+        {
+          "code": "ASX5331",
+          "description": "LANTERNA TRASEIRA LED BOTINHA - ESQUERDA - BIVOLT",
+          "unit": "UND"
+        },
+        {
+          "code": "ASX5337",
+          "description": "LANTERNA TRASEIRA LED SCANIA NTG - ESQUERDA - BIVOLT",
+          "unit": "UND"
+        },
+        {
+          "code": "ASX5338",
+          "description": "LANTERNA TRASEIRA LED IVECO - ESQUERDA - BIVOLT",
+          "unit": "UND"
+        },
+        {
+          "code": "ASX5344",
+          "description": "LANTERNA TRASEIRA LED RANDON COMPLETA - DIREITA - BIVOLT",
+          "unit": "UND"
+        },
+        {
+          "code": "ASX5354",
+          "description": "LANTERNA TRASEIRA LED RANDON COMPLETA - ESQUERDA - BIVOLT",
+          "unit": "UND"
+        },
+        {
+          "code": "ASX5391",
+          "description": "LANTERNA TRASEIRA LED PARA CAMINHAO - AMBAR - BIVOLT",
+          "unit": "UND"
+        },
+        {
+          "code": "ASX5392",
+          "description": "LANTERNA TRASEIRA LED PARA CAMINHAO - BRANCA - BIVOLT",
+          "unit": "UND"
+        },
+        {
+          "code": "ASX5393",
+          "description": "LANTERNA TRASEIRA LED PARA CAMINHAO - VERMELHA - BIVOLT",
+          "unit": "UND"
+        }
+      ]
+    },
+    {
+      "name": "LED COLOR SYNC",
+      "slug": "led-color-sync",
+      "productCount": 6,
+      "products": [
+        {
+          "code": "ASX1251",
+          "description": "LED COLOR SYNC PREMIUM CSP H1 - 100W - 18.000 LUMENS - BIVOLT",
+          "unit": "KIT"
+        },
+        {
+          "code": "ASX1253",
+          "description": "LED COLOR SYNC PREMIUM CSP H3 - 100W - 18.000 LUMENS - BIVOLT",
+          "unit": "KIT"
+        },
+        {
+          "code": "ASX1256",
+          "description": "LED COLOR SYNC PREMIUM CSP HB3/HB4 - 100W - 18.000 LUMENS - BIVOLT",
+          "unit": "KIT"
+        },
+        {
+          "code": "ASX1257",
+          "description": "LED COLOR SYNC PREMIUM CSP H7 - 100W - 18.000 LUMENS - BIVOLT",
+          "unit": "KIT"
+        },
+        {
+          "code": "ASX1261",
+          "description": "LED COLOR SYNC PREMIUM CSP H11 - 100W - 18.000 LUMENS - BIVOLT",
+          "unit": "KIT"
+        },
+        {
+          "code": "ASX1267",
+          "description": "LED COLOR SYNC PREMIUM CSP H27 - 100W - 18.000 LUMENS - BIVOLT",
+          "unit": "KIT"
+        }
+      ]
+    },
+    {
+      "name": "LED PLUG IN",
+      "slug": "led-plug-in",
+      "productCount": 5,
+      "products": [
+        {
+          "code": "ASX1801",
+          "description": "LED PLUG IN H1 - 50W - 7.500 LUMENS - 12V",
+          "unit": "KIT"
+        },
+        {
+          "code": "ASX1804",
+          "description": "LED PLUG IN H4 - 50W - 7.500 LUMENS - 12V",
+          "unit": "KIT"
+        },
+        {
+          "code": "ASX1806",
+          "description": "LED PLUG IN HB3/HB4 - 50W - 7.500 LUMENS - 12V",
+          "unit": "KIT"
+        },
+        {
+          "code": "ASX1807",
+          "description": "LED PLUG IN H7 - 50W - 7.500 LUMENS - 12V",
+          "unit": "KIT"
+        },
+        {
+          "code": "ASX1811",
+          "description": "LED PLUG IN H11 - 50W - 7.500 LUMENS - 12V",
+          "unit": "KIT"
+        }
+      ]
+    },
+    {
+      "name": "LED PREMIUM",
+      "slug": "led-premium",
+      "productCount": 7,
+      "products": [
+        {
+          "code": "ASX1201",
+          "description": "LED PREMIUM CSP H1 - 100W - 18.000 LUMENS - BIVOLT",
+          "unit": "KIT"
+        },
+        {
+          "code": "ASX1203",
+          "description": "LED PREMIUM CSP H3 - 100W - 18.000 LUMENS - BIVOLT",
+          "unit": "KIT"
+        },
+        {
+          "code": "ASX1204",
+          "description": "LED PREMIUM CSP H4 - 100W - 18.000 LUMENS - BIVOLT",
+          "unit": "KIT"
+        },
+        {
+          "code": "ASX1206",
+          "description": "LED PREMIUM CSP HB3/HB4 - 100W - 18.000 LUMENS - BIVOLT",
+          "unit": "KIT"
+        },
+        {
+          "code": "ASX1207",
+          "description": "LED PREMIUM CSP H7 - 100W - 18.000 LUMENS - BIVOLT",
+          "unit": "KIT"
+        },
+        {
+          "code": "ASX1211",
+          "description": "LED PREMIUM CSP H11 - 100W - 18.000 LUMENS - BIVOLT",
+          "unit": "KIT"
+        },
+        {
+          "code": "ASX1227",
+          "description": "LED PREMIUM CSP H27 - 100W - 18.000 LUMENS - BIVOLT",
+          "unit": "KIT"
+        }
+      ]
+    },
+    {
+      "name": "LÂMPADA",
+      "slug": "l-mpada",
+      "productCount": 79,
+      "products": [
+        {
+          "code": "ASX2101",
+          "description": "LÂMPADA H1 CLEAR - 55W - 12V",
+          "unit": "UND"
+        },
+        {
+          "code": "ASX2103",
+          "description": "LÂMPADA H3 CLEAR - 55W - 12V",
+          "unit": "UND"
+        },
+        {
+          "code": "ASX2105",
+          "description": "LÂMPADA HB3 CLEAR - 65W - 12V",
+          "unit": "UND"
+        },
+        {
+          "code": "ASX2106",
+          "description": "LÂMPADA HB4 CLEAR - 55W - 12V",
+          "unit": "UND"
+        },
+        {
+          "code": "ASX2107",
+          "description": "LÂMPADA H7 CLEAR - 55W - 12V",
+          "unit": "UND"
+        },
+        {
+          "code": "ASX2108",
+          "description": "LÂMPADA H8 CLEAR - 35W - 12V",
+          "unit": "UND"
+        },
+        {
+          "code": "ASX2111",
+          "description": "LÂMPADA H11 CLEAR - 55W - 12V",
+          "unit": "UND"
+        },
+        {
+          "code": "ASX2116",
+          "description": "LÂMPADA H16 CLEAR - 24W - PRESILHA - 12V",
+          "unit": "UND"
+        },
+        {
+          "code": "ASX2119",
+          "description": "LÂMPADA H16 CLEAR - 19W - TOYOTA - 12V",
+          "unit": "UND"
+        },
+        {
+          "code": "ASX2127",
+          "description": "LÂMPADA H27 881 CLEAR - 27W - 12V",
+          "unit": "UND"
+        },
+        {
+          "code": "ASX2128",
+          "description": "LÂMPADA H27 880 CLEAR - 27W - 12V",
+          "unit": "UND"
+        },
+        {
+          "code": "ASX2201",
+          "description": "LÂMPADA H1 CLEAR - 70W - 24V",
+          "unit": "UND"
+        },
+        {
+          "code": "ASX2203",
+          "description": "LÂMPADA H3 CLEAR - 70W - 24V",
+          "unit": "UND"
+        },
+        {
+          "code": "ASX2207",
+          "description": "LÂMPADA H7 CLEAR - 70W - 24V",
+          "unit": "UND"
+        },
+        {
+          "code": "ASX2211",
+          "description": "LÂMPADA H11 CLEAR - 70W - 24V",
+          "unit": "UND"
+        },
+        {
+          "code": "ASX2301",
+          "description": "LÂMPADA H1 SUPER BRANCA - 55W - 12V",
+          "unit": "UND"
+        },
+        {
+          "code": "ASX2303",
+          "description": "LÂMPADA H3 SUPER BRANCA - 55W - 12V",
+          "unit": "UND"
+        },
+        {
+          "code": "ASX2305",
+          "description": "LÂMPADA HB3 SUPER BRANCA - 65W - 12V",
+          "unit": "UND"
+        },
+        {
+          "code": "ASX2306",
+          "description": "LÂMPADA HB4 SUPER BRANCA - 55W - 12V",
+          "unit": "UND"
+        },
+        {
+          "code": "ASX2307",
+          "description": "LÂMPADA H7 SUPER BRANCA - 55W - 12V",
+          "unit": "UND"
+        },
+        {
+          "code": "ASX2308",
+          "description": "LÂMPADA H8 SUPER BRANCA - 35W - 12V",
+          "unit": "UND"
+        },
+        {
+          "code": "ASX2311",
+          "description": "LÂMPADA H11 SUPER BRANCA - 55W - 12V",
+          "unit": "UND"
+        },
+        {
+          "code": "ASX2315",
+          "description": "LÂMPADA H15 SUPER BRANCA - 15/55W - 12V",
+          "unit": "UND"
+        },
+        {
+          "code": "ASX2316",
+          "description": "LÂMPADA H16 SUPER BRANCA - 24W - PRESILHA - 12V",
+          "unit": "UND"
+        },
+        {
+          "code": "ASX2319",
+          "description": "LÂMPADA H16 SUPER BRANCA - 19W - TOYOTA - 12V",
+          "unit": "UND"
+        },
+        {
+          "code": "ASX2327",
+          "description": "LÂMPADA H27 881 SUPER BRANCA - 27W - 12V",
+          "unit": "UND"
+        },
+        {
+          "code": "ASX2328",
+          "description": "LÂMPADA H27 880 SUPER BRANCA - 27W - 12V",
+          "unit": "UND"
+        },
+        {
+          "code": "ASX2401",
+          "description": "LÂMPADA H1 SUPER BRANCA - 70W - 24V",
+          "unit": "UND"
+        },
+        {
+          "code": "ASX2403",
+          "description": "LÂMPADA H3 SUPER BRANCA - 70W - 24V",
+          "unit": "UND"
+        },
+        {
+          "code": "ASX2407",
+          "description": "LÂMPADA H7 SUPER BRANCA - 70W - 24V",
+          "unit": "UND"
+        },
+        {
+          "code": "ASX2515",
+          "description": "LÂMPADA T15 CLEAR - W16W - 12V",
+          "unit": "UND"
+        },
+        {
+          "code": "ASX2516",
+          "description": "LÂMPADA T15 AMBAR - W16W - 12V",
+          "unit": "UND"
+        },
+        {
+          "code": "ASX2534",
+          "description": "LÂMPADA 1034 CLEAR 2 POLOS - P21/5W - 12V",
+          "unit": "UND"
+        },
+        {
+          "code": "ASX2535",
+          "description": "LÂMPADA 1034 AMBAR 2 POLOS - P21/5W - 12V",
+          "unit": "UND"
+        },
+        {
+          "code": "ASX2541",
+          "description": "LÂMPADA 1141 CLEAR 1 POLO - P21W - 12V",
+          "unit": "UND"
+        },
+        {
+          "code": "ASX2542",
+          "description": "LÂMPADA 1141 AMBAR 1 POLO - P21W - 12V",
+          "unit": "UND"
+        },
+        {
+          "code": "ASX2567",
+          "description": "LÂMPADA 67 CLEAR - R5W - 12V",
+          "unit": "UND"
+        },
+        {
+          "code": "ASX2569",
+          "description": "LÂMPADA 69 CLEAR - T4W - 12V",
+          "unit": "UND"
+        },
+        {
+          "code": "ASX2634",
+          "description": "LÂMPADA 1034 CLEAR 2 POLOS - P21/5W - 24V",
+          "unit": "UND"
+        },
+        {
+          "code": "ASX2635",
+          "description": "LÂMPADA 1034 AMBAR 2 POLOS - P21/5W - 24V",
+          "unit": "UND"
+        },
+        {
+          "code": "ASX2641",
+          "description": "LÂMPADA 1141 CLEAR 1 POLO - P21W - 24V",
+          "unit": "UND"
+        },
+        {
+          "code": "ASX2642",
+          "description": "LÂMPADA 1141 AMBAR 1 POLO - P21W - 24V",
+          "unit": "UND"
+        },
+        {
+          "code": "ASX2667",
+          "description": "LÂMPADA 67 CLEAR - R5W - 24V",
+          "unit": "UND"
+        },
+        {
+          "code": "ASX2669",
+          "description": "LÂMPADA 69 CLEAR - T4W - 24V",
+          "unit": "UND"
+        },
+        {
+          "code": "ASX2801",
+          "description": "LÂMPADA H1 CLEAR STANDARD - 55W - 12V",
+          "unit": "UND"
+        },
+        {
+          "code": "ASX2803",
+          "description": "LÂMPADA H3 CLEAR STANDARD - 55W - 12V",
+          "unit": "UND"
+        },
+        {
+          "code": "ASX2805",
+          "description": "LÂMPADA HB3 CLEAR STANDARD - 65W - 12V",
+          "unit": "UND"
+        },
+        {
+          "code": "ASX2806",
+          "description": "LÂMPADA HB4 CLEAR STANDARD - 55W - 12V",
+          "unit": "UND"
+        },
+        {
+          "code": "ASX2807",
+          "description": "LÂMPADA H7 CLEAR STANDARD - 55W - 12V",
+          "unit": "UND"
+        },
+        {
+          "code": "ASX2811",
+          "description": "LÂMPADA H11 CLEAR STANDARD - 55W - 12V",
+          "unit": "UND"
+        },
+        {
+          "code": "ASX2903",
+          "description": "LÂMPADA H3 CLEAR STANDARD - 70W - 24V",
+          "unit": "UND"
+        },
+        {
+          "code": "ASX2907",
+          "description": "LÂMPADA H7 CLEAR STANDARD - 70W - 24V",
+          "unit": "UND"
+        },
+        {
+          "code": "ASX3201",
+          "description": "LÂMPADA 1141/67 COB 1 POLO - BRANCA - 12V",
+          "unit": "UND"
+        },
+        {
+          "code": "ASX3202",
+          "description": "LÂMPADA 1034 COB 2 POLOS - BRANCA - 12V",
+          "unit": "UND"
+        },
+        {
+          "code": "ASX3211",
+          "description": "LÂMPADA 1141/67 COB 1 POLO - BRANCA - 24V",
+          "unit": "UND"
+        },
+        {
+          "code": "ASX3212",
+          "description": "LÂMPADA 1034 COB 2 POLOS - BRANCA - 24V",
+          "unit": "UND"
+        },
+        {
+          "code": "ASX3221",
+          "description": "LÂMPADA 1141/67 COB 1 POLO - AMARELA - 12V",
+          "unit": "UND"
+        },
+        {
+          "code": "ASX3222",
+          "description": "LÂMPADA 1034 COB 2 POLOS CAMBUS - VERMELHA - 12V",
+          "unit": "UND"
+        },
+        {
+          "code": "ASX3231",
+          "description": "LÂMPADA 1141/67 8 LED 1 POLO - BRANCA - 12V",
+          "unit": "UND"
+        },
+        {
+          "code": "ASX3232",
+          "description": "LÂMPADA 1034 8 LED 2 POLOS - BRANCA - 12V",
+          "unit": "UND"
+        },
+        {
+          "code": "ASX3241",
+          "description": "LÂMPADA 1141/67 8 LED 1 POLO - BRANCA - 24V",
+          "unit": "UND"
+        },
+        {
+          "code": "ASX3242",
+          "description": "LÂMPADA 1034 8 LED 2 POLOS - BRANCA - 24V",
+          "unit": "UND"
+        },
+        {
+          "code": "ASX3251",
+          "description": "LÂMPADA 1141/67 45 LED SMD 1 POLO CAMBUS - 12V",
+          "unit": "UND"
+        },
+        {
+          "code": "ASX3252",
+          "description": "LÂMPADA 1034 45 LED SMD 2 POLOS CAMBUS - 12V",
+          "unit": "UND"
+        },
+        {
+          "code": "ASX3253",
+          "description": "LÂMPADA 1141/67 144 LED SMD 1 POLO CAMBUS - BIVOLT",
+          "unit": "UND"
+        },
+        {
+          "code": "ASX3254",
+          "description": "LÂMPADA 1034 144 LED SMD 2 POLOS CAMBUS - BIVOLT",
+          "unit": "UND"
+        },
+        {
+          "code": "ASX3255",
+          "description": "LÂMPADA 1141/67 144 LED SMD 1 POLO CAMBUS - AMBAR - BIVOLT",
+          "unit": "UND"
+        },
+        {
+          "code": "ASX3256",
+          "description": "LÂMPADA 1034 144 LED SMD 2 POLOS CAMBUS - AMBAR - BIVOLT",
+          "unit": "UND"
+        },
+        {
+          "code": "ASX3257",
+          "description": "LÂMPADA 1034 144 LED SMD 2 POLOS CAMBUS - VERMELHA - BIVOLT",
+          "unit": "UND"
+        },
+        {
+          "code": "ASX3261",
+          "description": "LÂMPADA 1141/67 3 LED BULBO 1 POLO - 12V",
+          "unit": "UND"
+        },
+        {
+          "code": "ASX3262",
+          "description": "LÂMPADA 1034 3 LED BULBO 2 POLOS - 12V",
+          "unit": "UND"
+        },
+        {
+          "code": "ASX3271",
+          "description": "LÂMPADA 1141/67 3 LED BULBO 1 POLO - 24V",
+          "unit": "UND"
+        },
+        {
+          "code": "ASX3272",
+          "description": "LÂMPADA 1034 3 LED BULBO 2 POLOS - 24V",
+          "unit": "UND"
+        },
+        {
+          "code": "ASX3341",
+          "description": "LÂMPADA 69 4 LED - 12V",
+          "unit": "UND"
+        },
+        {
+          "code": "ASX3342",
+          "description": "LÂMPADA 69 4 LED - 24V",
+          "unit": "UND"
+        },
+        {
+          "code": "ASX3351",
+          "description": "LÂMPADA 69 5 LED - 12V",
+          "unit": "UND"
+        },
+        {
+          "code": "ASX3352",
+          "description": "LÂMPADA 69 5 LED - 24V",
+          "unit": "UND"
+        },
+        {
+          "code": "ASX3515",
+          "description": "LÂMPADA T15 45 LED SMD CAMBUS - BIVOLT",
+          "unit": "UND"
+        },
+        {
+          "code": "ASX7103",
+          "description": "LÂMPADA M5 CLEAR MOTO - 35W - 12V",
+          "unit": "UND"
+        }
+      ]
+    },
+    {
+      "name": "LÂMPADA H4",
+      "slug": "l-mpada-h4",
+      "productCount": 8,
+      "products": [
+        {
+          "code": "ASX2104",
+          "description": "LÂMPADA H4 CLEAR - 60/55W - 12V",
+          "unit": "UND"
+        },
+        {
+          "code": "ASX2204",
+          "description": "LÂMPADA H4 CLEAR - 75/70W - 24V",
+          "unit": "UND"
+        },
+        {
+          "code": "ASX2304",
+          "description": "LÂMPADA H4 SUPER BRANCA - 60/55W - 12V",
+          "unit": "UND"
+        },
+        {
+          "code": "ASX2404",
+          "description": "LÂMPADA H4 SUPER BRANCA - 75/70W - 24V",
+          "unit": "UND"
+        },
+        {
+          "code": "ASX2804",
+          "description": "LÂMPADA H4 CLEAR STANDARD - 60/55W - 12V",
+          "unit": "UND"
+        },
+        {
+          "code": "ASX2904",
+          "description": "LÂMPADA H4 CLEAR STANDARD - 75/70W - 24V",
+          "unit": "UND"
+        },
+        {
+          "code": "ASX7101",
+          "description": "LÂMPADA H4 CLEAR MOTO - 35W - 12V",
+          "unit": "UND"
+        },
+        {
+          "code": "ASX7102",
+          "description": "LÂMPADA H4 SUPER BRANCA MOTO - 35W - 12V",
+          "unit": "UND"
+        }
+      ]
+    },
+    {
+      "name": "LÂMPADA T10",
+      "slug": "l-mpada-t10",
+      "productCount": 32,
+      "products": [
+        {
+          "code": "ASX2510",
+          "description": "LÂMPADA T10 CLEAR ESMAGADA - W5W - 12V",
+          "unit": "UND"
+        },
+        {
+          "code": "ASX2511",
+          "description": "LÂMPADA T10 BLUE ESMAGADA - W5W - 12V",
+          "unit": "UND"
+        },
+        {
+          "code": "ASX2610",
+          "description": "LÂMPADA T10 CLEAR ESMAGADA - W5W - 24V",
+          "unit": "UND"
+        },
+        {
+          "code": "ASX3001",
+          "description": "LÂMPADA T10 CERÂMICA - 6000K - 12V",
+          "unit": "UND"
+        },
+        {
+          "code": "ASX3002",
+          "description": "LÂMPADA T10 CERÂMICA - 6000K - 24V",
+          "unit": "UND"
+        },
+        {
+          "code": "ASX3003",
+          "description": "LÂMPADA T10 CERÂMICA - 4300K - 12V",
+          "unit": "UND"
+        },
+        {
+          "code": "ASX3004",
+          "description": "LÂMPADA T10 4 LED - BRANCA - 12V",
+          "unit": "UND"
+        },
+        {
+          "code": "ASX3005",
+          "description": "LÂMPADA T10 5 LED - BRANCA - 12V",
+          "unit": "UND"
+        },
+        {
+          "code": "ASX3006",
+          "description": "LÂMPADA T10 COB ACRÍLICO - BRANCA - 12V",
+          "unit": "UND"
+        },
+        {
+          "code": "ASX3007",
+          "description": "LÂMPADA T10 COB - BRANCA - 12V",
+          "unit": "UND"
+        },
+        {
+          "code": "ASX3008",
+          "description": "LÂMPADA T10 8 LED - BRANCA - 12V",
+          "unit": "UND"
+        },
+        {
+          "code": "ASX3012",
+          "description": "LÂMPADA T10 12 LED SMD SILICONE - BRANCA - 12V",
+          "unit": "UND"
+        },
+        {
+          "code": "ASX3014",
+          "description": "LÂMPADA T10 4 LED - BRANCA - 24V",
+          "unit": "UND"
+        },
+        {
+          "code": "ASX3015",
+          "description": "LÂMPADA T10 5 LED - BRANCA - 24V",
+          "unit": "UND"
+        },
+        {
+          "code": "ASX3016",
+          "description": "LÂMPADA T10 COB ACRÍLICO - BRANCA - 24V",
+          "unit": "UND"
+        },
+        {
+          "code": "ASX3020",
+          "description": "LÂMPADA T10 20 LED - BRANCA - 12V",
+          "unit": "UND"
+        },
+        {
+          "code": "ASX3021",
+          "description": "LÂMPADA T10 20 LED - BRANCA - 24V",
+          "unit": "UND"
+        },
+        {
+          "code": "ASX3022",
+          "description": "LÂMPADA T10 12 LED SMD SILICONE - BRANCA - 24V",
+          "unit": "UND"
+        },
+        {
+          "code": "ASX3023",
+          "description": "LÂMPADA T10 12 LED SMD CAMBUS - 6000K - BIVOLT",
+          "unit": "UND"
+        },
+        {
+          "code": "ASX3024",
+          "description": "LÂMPADA T10 24 LED SMD CAMBUS - 6000K - 12V",
+          "unit": "UND"
+        },
+        {
+          "code": "ASX3025",
+          "description": "LÂMPADA T10 15 LED SMD CAMBUS - 6000K - 12V",
+          "unit": "UND"
+        },
+        {
+          "code": "ASX3026",
+          "description": "LÂMPADA T10 26 LED SMD CAMBUS - 6000K - BIVOLT",
+          "unit": "UND"
+        },
+        {
+          "code": "ASX3027",
+          "description": "LÂMPADA T10 27 LED SMD CAMBUS - 6000K - BIVOLT",
+          "unit": "UND"
+        },
+        {
+          "code": "ASX3028",
+          "description": "LÂMPADA T10 24 LED SMD HI-TECH CAMBUS - 6000K - 12V",
+          "unit": "UND"
+        },
+        {
+          "code": "ASX3029",
+          "description": "LÂMPADA T10 15 LED SMD CAMBUS - 6000K - 24V",
+          "unit": "UND"
+        },
+        {
+          "code": "ASX3032",
+          "description": "LÂMPADA T10 12 LED SMD SILICONE - STROBE - 12V",
+          "unit": "UND"
+        },
+        {
+          "code": "ASX3034",
+          "description": "LÂMPADA T10 4 LED - AZUL - 12V",
+          "unit": "UND"
+        },
+        {
+          "code": "ASX3035",
+          "description": "LÂMPADA T10 5 LED - AZUL - 12V",
+          "unit": "UND"
+        },
+        {
+          "code": "ASX3036",
+          "description": "LÂMPADA T10 COB ACRÍLICO - AZUL - 12V",
+          "unit": "UND"
+        },
+        {
+          "code": "ASX3042",
+          "description": "LÂMPADA T10 42 LED - BRANCA - 12V",
+          "unit": "UND"
+        },
+        {
+          "code": "ASX3060",
+          "description": "LÂMPADA T10 2 LED CSP CAMBUS - 6000K - BIVOLT",
+          "unit": "UND"
+        },
+        {
+          "code": "ASX3094",
+          "description": "LÂMPADA T10 - RGB - 12V",
+          "unit": "UND"
+        }
+      ]
+    },
+    {
+      "name": "LÂMPADA T20",
+      "slug": "l-mpada-t20",
+      "productCount": 10,
+      "products": [
+        {
+          "code": "ASX2520",
+          "description": "LÂMPADA T20 CLEAR 1 POLO - W21W - 12V",
+          "unit": "UND"
+        },
+        {
+          "code": "ASX2521",
+          "description": "LÂMPADA T20 CLEAR 2 POLOS - W21/5W - 12V",
+          "unit": "UND"
+        },
+        {
+          "code": "ASX2522",
+          "description": "LÂMPADA T20 AMBAR 2 POLOS - W21/5W - 12V",
+          "unit": "UND"
+        },
+        {
+          "code": "ASX2523",
+          "description": "LÂMPADA T20 CLEAR 1 POLO - 3156 - 27W - 12V",
+          "unit": "UND"
+        },
+        {
+          "code": "ASX2524",
+          "description": "LÂMPADA T20 CLEAR 2 POLOS - 3157 - 27/7W - 12V",
+          "unit": "UND"
+        },
+        {
+          "code": "ASX3501",
+          "description": "LÂMPADA T20 COB 1 POLO - BRANCA - 12V",
+          "unit": "UND"
+        },
+        {
+          "code": "ASX3502",
+          "description": "LÂMPADA T20 COB 2 POLOS - BRANCA - 12V",
+          "unit": "UND"
+        },
+        {
+          "code": "ASX3521",
+          "description": "LÂMPADA T20 COB 2 POLOS - AMBAR - 12V",
+          "unit": "UND"
+        },
+        {
+          "code": "ASX3522",
+          "description": "LÂMPADA T20 COB 1 POLO - AMBAR - 12V",
+          "unit": "UND"
+        },
+        {
+          "code": "ASX3545",
+          "description": "LÂMPADA T20 45 LED SMD 2 POLOS CAMBUS - 12V",
+          "unit": "UND"
+        }
+      ]
+    },
+    {
+      "name": "LÂMPADA T5",
+      "slug": "l-mpada-t5",
+      "productCount": 13,
+      "products": [
+        {
+          "code": "ASX2505",
+          "description": "LÂMPADA T5 CLEAR SOQUETE PAINEL - 1,5W - 12V",
+          "unit": "UND"
+        },
+        {
+          "code": "ASX2506",
+          "description": "LÂMPADA T5 CLEAR PINGO - 1,2W - 12V",
+          "unit": "UND"
+        },
+        {
+          "code": "ASX2605",
+          "description": "LÂMPADA T5 CLEAR SOQUETE PAINEL - 1,5W - 24V",
+          "unit": "UND"
+        },
+        {
+          "code": "ASX2606",
+          "description": "LÂMPADA T5 CLEAR PINGO - 1,2W - 24V",
+          "unit": "UND"
+        },
+        {
+          "code": "ASX3401",
+          "description": "LÂMPADA T5 1 LED PINGO - BRANCA - 12V",
+          "unit": "UND"
+        },
+        {
+          "code": "ASX3402",
+          "description": "LÂMPADA T5 1 LED PINGO - AZUL - 12V",
+          "unit": "UND"
+        },
+        {
+          "code": "ASX3403",
+          "description": "LÂMPADA T5 1 LED PINGO - VERMELHA - 12V",
+          "unit": "UND"
+        },
+        {
+          "code": "ASX3410",
+          "description": "LÂMPADA T5 1 LED COM SOQUETE - BRANCA - 12V",
+          "unit": "UND"
+        },
+        {
+          "code": "ASX3411",
+          "description": "LÂMPADA T5 1 LED COM SOQUETE - BRANCA - 24V",
+          "unit": "UND"
+        },
+        {
+          "code": "ASX3412",
+          "description": "LÂMPADA T5 1 LED COM SOQUETE - AZUL - 12V",
+          "unit": "UND"
+        },
+        {
+          "code": "ASX3413",
+          "description": "LÂMPADA T5 1 LED COM SOQUETE - AZUL - 24V",
+          "unit": "UND"
+        },
+        {
+          "code": "ASX3414",
+          "description": "LÂMPADA T5 1 LED COM SOQUETE - VERMELHA - 12V",
+          "unit": "UND"
+        },
+        {
+          "code": "ASX3415",
+          "description": "LÂMPADA T5 1 LED COM SOQUETE - VERMELHA - 24V",
+          "unit": "UND"
+        }
+      ]
+    },
+    {
+      "name": "LÂMPADA TORPEDO",
+      "slug": "l-mpada-torpedo",
+      "productCount": 14,
+      "products": [
+        {
+          "code": "ASX2501",
+          "description": "LÂMPADA TORPEDO CLEAR 31MM - 12V",
+          "unit": "UND"
+        },
+        {
+          "code": "ASX2502",
+          "description": "LÂMPADA TORPEDO CLEAR 36MM - 12V",
+          "unit": "UND"
+        },
+        {
+          "code": "ASX2503",
+          "description": "LÂMPADA TORPEDO CLEAR 41MM - 12V",
+          "unit": "UND"
+        },
+        {
+          "code": "ASX3101",
+          "description": "LÂMPADA TORPEDO COB 31MM - 12V",
+          "unit": "UND"
+        },
+        {
+          "code": "ASX3102",
+          "description": "LÂMPADA TORPEDO COB 36MM - 12V",
+          "unit": "UND"
+        },
+        {
+          "code": "ASX3103",
+          "description": "LÂMPADA TORPEDO COB 41MM - 12V",
+          "unit": "UND"
+        },
+        {
+          "code": "ASX3104",
+          "description": "LÂMPADA TORPEDO COB 41MM - 24V",
+          "unit": "UND"
+        },
+        {
+          "code": "ASX3111",
+          "description": "LÂMPADA TORPEDO 10 LED CSP CAMBUS 31MM - 12V",
+          "unit": "UND"
+        },
+        {
+          "code": "ASX3112",
+          "description": "LÂMPADA TORPEDO 12 LED CSP CAMBUS 36MM - 12V",
+          "unit": "UND"
+        },
+        {
+          "code": "ASX3113",
+          "description": "LÂMPADA TORPEDO 12 LED CSP CAMBUS 41MM - 12V",
+          "unit": "UND"
+        },
+        {
+          "code": "ASX3114",
+          "description": "LÂMPADA TORPEDO 12 LED CSP CAMBUS 41MM - 24V",
+          "unit": "UND"
+        },
+        {
+          "code": "ASX3121",
+          "description": "LÂMPADA TORPEDO 8 LED CSP CAMBUS 31MM - BIVOLT",
+          "unit": "UND"
+        },
+        {
+          "code": "ASX3122",
+          "description": "LÂMPADA TORPEDO 10 LED CSP CAMBUS 36MM - BIVOLT",
+          "unit": "UND"
+        },
+        {
+          "code": "ASX3123",
+          "description": "LÂMPADA TORPEDO 10 LED CSP CAMBUS 41MM - BIVOLT",
+          "unit": "UND"
+        }
+      ]
+    },
+    {
+      "name": "LÂMPADA XENON",
+      "slug": "l-mpada-xenon",
+      "productCount": 8,
+      "products": [
+        {
+          "code": "ASX2001",
+          "description": "LÂMPADA XENON ORIGINAL D1S - 4300K - 12V",
+          "unit": "UND"
+        },
+        {
+          "code": "ASX2002",
+          "description": "LÂMPADA XENON ORIGINAL D2S - 4300K - 12V",
+          "unit": "UND"
+        },
+        {
+          "code": "ASX2003",
+          "description": "LÂMPADA XENON ORIGINAL D3S - 4300K - 12V",
+          "unit": "UND"
+        },
+        {
+          "code": "ASX2004",
+          "description": "LÂMPADA XENON ORIGINAL D4S - 4300K - 12V",
+          "unit": "UND"
+        },
+        {
+          "code": "ASX2005",
+          "description": "LÂMPADA XENON ORIGINAL D5S - 4300K - 12V",
+          "unit": "UND"
+        },
+        {
+          "code": "ASX2008",
+          "description": "LÂMPADA XENON ORIGINAL D8S - 4300K - 12V",
+          "unit": "UND"
+        },
+        {
+          "code": "ASX2012",
+          "description": "LÂMPADA XENON ORIGINAL D2R - 4300K - 12V",
+          "unit": "UND"
+        },
+        {
+          "code": "ASX2014",
+          "description": "LÂMPADA XENON ORIGINAL D4R - 4300K - 12V",
+          "unit": "UND"
+        }
+      ]
+    },
+    {
+      "name": "MINI STROBE",
+      "slug": "mini-strobe",
+      "productCount": 4,
+      "products": [
+        {
+          "code": "ASX6081",
+          "description": "MINI STROBE - BRANCO - BIVOLT",
+          "unit": "KIT"
+        },
+        {
+          "code": "ASX6082",
+          "description": "MINI STROBE - AMBAR - BIVOLT",
+          "unit": "KIT"
+        },
+        {
+          "code": "ASX6083",
+          "description": "MINI STROBE - AZUL - BIVOLT",
+          "unit": "KIT"
+        },
+        {
+          "code": "ASX6084",
+          "description": "MINI STROBE - VERMELHO - BIVOLT",
+          "unit": "KIT"
+        }
+      ]
+    },
+    {
+      "name": "MÓDULO",
+      "slug": "m-dulo",
+      "productCount": 4,
+      "products": [
+        {
+          "code": "ASX1710",
+          "description": "MODULO LED L1B - TOYOTA - 50W - 5.000 LUMENS - 12V",
+          "unit": "KIT"
+        },
+        {
+          "code": "ASX6131",
+          "description": "MÓDULO 3 LED - 3W - BRANCO - 12V",
+          "unit": "UND"
+        },
+        {
+          "code": "ASX6132",
+          "description": "MÓDULO 3 LED - 3W - BRANCO - 24V",
+          "unit": "UND"
+        },
+        {
+          "code": "ASX6133",
+          "description": "MÓDULO 3 LED - 3W - RGB - 12V",
+          "unit": "UND"
+        }
+      ]
+    },
+    {
+      "name": "OUTROS",
+      "slug": "outros",
+      "productCount": 107,
+      "products": [
+        {
+          "code": "ASX1501",
+          "description": "LED COB H1 - 30W - 3.500 LUMENS - 12V",
+          "unit": "KIT"
+        },
+        {
+          "code": "ASX1503",
+          "description": "LED COB H3 - 30W - 3.500 LUMENS - 12V",
+          "unit": "KIT"
+        },
+        {
+          "code": "ASX1504",
+          "description": "LED COB H4 - 30W - 3.500 LUMENS - 12V",
+          "unit": "KIT"
+        },
+        {
+          "code": "ASX1506",
+          "description": "LED COB HB3/HB4 - 30W - 3.500 LUMENS - 12V",
+          "unit": "KIT"
+        },
+        {
+          "code": "ASX1507",
+          "description": "LED COB H7 - 30W - 3.500 LUMENS - 12V",
+          "unit": "KIT"
+        },
+        {
+          "code": "ASX1511",
+          "description": "LED COB H11 - 30W - 3.500 LUMENS - 12V",
+          "unit": "KIT"
+        },
+        {
+          "code": "ASX1527",
+          "description": "LED COB H27 - 30W - 3.500 LUMENS - 12V",
+          "unit": "KIT"
+        },
+        {
+          "code": "ASX1604",
+          "description": "KIT LED H4 PROJETOR ELIPTICO - 50W - 7.500 LUMENS - BIVOLT",
+          "unit": "KIT"
+        },
+        {
+          "code": "ASX1606",
+          "description": "KIT LED HB3/HB4 PROJETOR ELIPTICO - 50W - 7.500 LUMENS - BIVOLT",
+          "unit": "KIT"
+        },
+        {
+          "code": "ASX1607",
+          "description": "KIT LED H7 PROJETOR ELIPTICO - 50W - 7.500 LUMENS - BIVOLT",
+          "unit": "KIT"
+        },
+        {
+          "code": "ASX1611",
+          "description": "KIT LED H11 PROJETOR ELIPTICO - 50W - 7.500 LUMENS - BIVOLT",
+          "unit": "KIT"
+        },
+        {
+          "code": "ASX1630",
+          "description": "KIT LED PROJETOR RETROFIT UNIVERSAL 2,5\" - 80W - 12.000 LUMENS - BIVOLT",
+          "unit": "KIT"
+        },
+        {
+          "code": "ASX1631",
+          "description": "KIT LED MINI PROJETOR BIFOCAL UNIVERSAL - 40W - 6.000 LUMENS - BIVOLT",
+          "unit": "KIT"
+        },
+        {
+          "code": "ASX1701",
+          "description": "D1S/D1R LED CSP PLUG & PLAY - 100W - 14.000 LUMENS - BIVOLT",
+          "unit": "UND"
+        },
+        {
+          "code": "ASX1702",
+          "description": "D2S/D2R LED CSP PLUG & PLAY - 100W - 14.000 LUMENS - BIVOLT",
+          "unit": "UND"
+        },
+        {
+          "code": "ASX1703",
+          "description": "D3S/D3R/D8 LED CSP PLUG & PLAY - 100W - 14.000 LUMENS - BIVOLT",
+          "unit": "UND"
+        },
+        {
+          "code": "ASX1704",
+          "description": "D4S/D4R LED CSP PLUG & PLAY - 100W - 14.000 LUMENS - BIVOLT",
+          "unit": "UND"
+        },
+        {
+          "code": "ASX1705",
+          "description": "D5S/D5R LED CSP PLUG & PLAY - 100W - 14.000 LUMENS - BIVOLT",
+          "unit": "UND"
+        },
+        {
+          "code": "ASX3531",
+          "description": "PLACA LED ADAPTÁVEL - 12V",
+          "unit": "UND"
+        },
+        {
+          "code": "ASX3532",
+          "description": "PLACA LED ADAPTÁVEL - 24V",
+          "unit": "UND"
+        },
+        {
+          "code": "ASX3533",
+          "description": "PLACA ADAPTÁVEL 54 LED - 12V",
+          "unit": "UND"
+        },
+        {
+          "code": "ASX3534",
+          "description": "PLACA ADAPTÁVEL 54 LED - 24V",
+          "unit": "UND"
+        },
+        {
+          "code": "ASX4003",
+          "description": "WORKLIGHT REDONDO MINI 3 LED - 13W - BIVOLT",
+          "unit": "UND"
+        },
+        {
+          "code": "ASX4009",
+          "description": "WORKLIGHT REDONDO MINI 9 LED - 27W - 9 CM - BIVOLT",
+          "unit": "UND"
+        },
+        {
+          "code": "ASX4019",
+          "description": "WORKLIGHT REDONDO MINI 14 LED - 42W - 9 CM - BIVOLT",
+          "unit": "UND"
+        },
+        {
+          "code": "ASX4027",
+          "description": "WORKLIGHT REDONDO 9 LED - 27W - BIVOLT",
+          "unit": "UND"
+        },
+        {
+          "code": "ASX4042",
+          "description": "WORKLIGHT REDONDO 14 LED - 42W - BIVOLT",
+          "unit": "UND"
+        },
+        {
+          "code": "ASX4063",
+          "description": "WORKLIGHT REDONDO 21 LED - 63W - BIVOLT",
+          "unit": "UND"
+        },
+        {
+          "code": "ASX4127",
+          "description": "WORKLIGHT QUADRADO 9 LED - 27W - BIVOLT",
+          "unit": "UND"
+        },
+        {
+          "code": "ASX4142",
+          "description": "WORKLIGHT QUADRADO MINI PREMIUM 16 LED - 48W - 13 CM BIVOLT",
+          "unit": "UND"
+        },
+        {
+          "code": "ASX4143",
+          "description": "WORKLIGHT QUADRADO PREMIUM 16 LED - 48W - BIVOLT",
+          "unit": "UND"
+        },
+        {
+          "code": "ASX4148",
+          "description": "WORKLIGHT QUADRADO 16 LED - 48W - BIVOLT",
+          "unit": "UND"
+        },
+        {
+          "code": "ASX4201",
+          "description": "WORKLIGHT RETANGULAR 8 LED - 24W - BIVOLT",
+          "unit": "UND"
+        },
+        {
+          "code": "ASX4202",
+          "description": "WORKLIGHT RETANGULAR 4D 8 LED - 24W - BIVOLT",
+          "unit": "UND"
+        },
+        {
+          "code": "ASX4203",
+          "description": "WORKLIGHT STROBO MULTIPLAS FUNÇÕES - BIVOLT",
+          "unit": "UND"
+        },
+        {
+          "code": "ASX4204",
+          "description": "WORKLIGHT OVAL 8 LED - 24W - BIVOLT",
+          "unit": "UND"
+        },
+        {
+          "code": "ASX4306",
+          "description": "WORKLIGHT MINI BARRA 20 LED - 20W - BIVOLT",
+          "unit": "UND"
+        },
+        {
+          "code": "ASX4340",
+          "description": "WORKLIGHT BARRA 40 LED - 120W - BIVOLT",
+          "unit": "UND"
+        },
+        {
+          "code": "ASX4360",
+          "description": "WORKLIGHT BARRA 60 LED - 180W - BIVOLT",
+          "unit": "UND"
+        },
+        {
+          "code": "ASX4370",
+          "description": "WORKLIGHT DARK CUBO 4 LED CSP - 40W - BIVOLT",
+          "unit": "UND"
+        },
+        {
+          "code": "ASX4371",
+          "description": "WORKLIGHT DARK BARRA 4 LED CSP - 40W - BIVOLT",
+          "unit": "UND"
+        },
+        {
+          "code": "ASX4372",
+          "description": "WORKLIGHT DARK BARRA 16 LED CSP - 160W - BIVOLT",
+          "unit": "UND"
+        },
+        {
+          "code": "ASX4405",
+          "description": "FAROL REDONDO 5,75” - H4 ANGEL EYE - BIVOLT",
+          "unit": "UND"
+        },
+        {
+          "code": "ASX4407",
+          "description": "FAROL REDONDO 7” - H4 ANGEL EYE - BIVOLT",
+          "unit": "UND"
+        },
+        {
+          "code": "ASX5013",
+          "description": "LUMINÁRIA PENDENTE 48 LED - 6W - BIVOLT",
+          "unit": "UND"
+        },
+        {
+          "code": "ASX5015",
+          "description": "LUMINÁRIA 48 LED - 8W - BIVOLT",
+          "unit": "UND"
+        },
+        {
+          "code": "ASX5030",
+          "description": "LUMINÁRIA 72 LED - 12W - BIVOLT",
+          "unit": "UND"
+        },
+        {
+          "code": "ASX5040",
+          "description": "RÉGUA DE LED 6 LED - 40 CM - BIVOLT",
+          "unit": "UND"
+        },
+        {
+          "code": "ASX5050",
+          "description": "BARRA ALUMÍNIO 33 LED - 50 CM - BIVOLT",
+          "unit": "UND"
+        },
+        {
+          "code": "ASX5060",
+          "description": "RÉGUA DE LED 12 LED - 60 CM - BIVOLT",
+          "unit": "UND"
+        },
+        {
+          "code": "ASX5101",
+          "description": "MICROFONE PTT 4 PINOS - BIVOLT",
+          "unit": "UND"
+        },
+        {
+          "code": "ASX5102",
+          "description": "BOMBINHA DE ÁGUA - 12V",
+          "unit": "UND"
+        },
+        {
+          "code": "ASX5103",
+          "description": "BOMBINHA DE ÁGUA - 24V",
+          "unit": "UND"
+        },
+        {
+          "code": "ASX5105",
+          "description": "SIRENE - 1 TOM - BIVOLT",
+          "unit": "UND"
+        },
+        {
+          "code": "ASX5106",
+          "description": "SIRENE COM LED - 6 TONS - BIVOLT",
+          "unit": "UND"
+        },
+        {
+          "code": "ASX6001",
+          "description": "DRL SETA COM PISCA INTEGRADO - BIVOLT",
+          "unit": "KIT"
+        },
+        {
+          "code": "ASX6002",
+          "description": "FITA DRL LED DUAL COLOR - 12V",
+          "unit": "KIT"
+        },
+        {
+          "code": "ASX6085",
+          "description": "KIT STROBE RITMICO RGB - 12V",
+          "unit": "KIT"
+        },
+        {
+          "code": "ASX6103",
+          "description": "EAGLE LED COB - 12V",
+          "unit": "KIT"
+        },
+        {
+          "code": "ASX6104",
+          "description": "BLUE SPOT - 20W - BIVOLT",
+          "unit": "UND"
+        },
+        {
+          "code": "ASX6105",
+          "description": "RED LINE - 20W - BIVOLT",
+          "unit": "UND"
+        },
+        {
+          "code": "ASX6106",
+          "description": "MINI LED LUZ DE GRADE UNIVERSAL - AMBAR - 12V",
+          "unit": "KIT"
+        },
+        {
+          "code": "ASX6107",
+          "description": "MINI LED LUZ DE GRADE UNIVERSAL - DUAL COLOR - 12V",
+          "unit": "KIT"
+        },
+        {
+          "code": "ASX6121",
+          "description": "DRL LED COB - 12V",
+          "unit": "PAR"
+        },
+        {
+          "code": "ASX6122",
+          "description": "DRL LED COB - 24V",
+          "unit": "PAR"
+        },
+        {
+          "code": "ASX6201",
+          "description": "MEGAFONE 7 TONS - BIVOLT",
+          "unit": "UND"
+        },
+        {
+          "code": "ASX7001",
+          "description": "LED H4 MOTO - 12W - 1.000 LUMENS - 12V",
+          "unit": "UND"
+        },
+        {
+          "code": "ASX7002",
+          "description": "LED M5 MOTO 2 POLOS - 12W - 1.000 LUMENS - 12V",
+          "unit": "UND"
+        },
+        {
+          "code": "ASX7004",
+          "description": "LED H4 MOTO PROJETOR ELIPTICO - 30W - 3.000 LUMENS - BIVOLT",
+          "unit": "UND"
+        },
+        {
+          "code": "ASX7005",
+          "description": "LED M5 MOTO PROJETOR ELIPTICO - 2 POLOS - 30W - 3.000 LUMENS - BIVOLT",
+          "unit": "UND"
+        },
+        {
+          "code": "ASX8002",
+          "description": "MP3 PLAYER STANDARD COM 1 USB E BLUETOOTH - 12V",
+          "unit": "UND"
+        },
+        {
+          "code": "ASX8003",
+          "description": "MP3 PLAYER COM 2 USB E BLUETOOTH - 12V",
+          "unit": "UND"
+        },
+        {
+          "code": "ASX8005",
+          "description": "MP5 PLAYER - TOUCH - 2 DIN - 12V",
+          "unit": "UND"
+        },
+        {
+          "code": "ASX8006",
+          "description": "MP5 PLAYER - 2 USB E 1 USBC - 2 DIN - 12V",
+          "unit": "UND"
+        },
+        {
+          "code": "ASX8007",
+          "description": "CENTRAL MULTIMÍDIA 7\" - ANDROID - 2 DIN - 12V",
+          "unit": "UND"
+        },
+        {
+          "code": "ASX8008",
+          "description": "CAIXA DE SOM SLIM - 150W RMS - 12V",
+          "unit": "UND"
+        },
+        {
+          "code": "ASX8009",
+          "description": "SUBWOOFER PREMIUM SLIM - 300W RMS - 12V",
+          "unit": "UND"
+        },
+        {
+          "code": "ASX8021",
+          "description": "CABO RCA 2X2 - 1M - SILICONADO",
+          "unit": "UND"
+        },
+        {
+          "code": "ASX8025",
+          "description": "CABO RCA 2X2 - 5M - SILICONADO",
+          "unit": "UND"
+        },
+        {
+          "code": "ASX8030",
+          "description": "CABO Y (2 MACHO X 1 FEMEA) - SILICONADO",
+          "unit": "UND"
+        },
+        {
+          "code": "ASX8201",
+          "description": "SENSOR DE ESTACIONAMENTO - PRETO - 12V",
+          "unit": "KIT"
+        },
+        {
+          "code": "ASX8202",
+          "description": "SENSOR DE ESTACIONAMENTO - PRATA - 12V",
+          "unit": "KIT"
+        },
+        {
+          "code": "ASX8203",
+          "description": "SENSOR DE ESTACIONAMENTO - BRANCO - 12V",
+          "unit": "KIT"
+        },
+        {
+          "code": "ASX8205",
+          "description": "SENSOR DE ESTACIONAMENTO EMBORRACHADO - PRETO - 12V",
+          "unit": "KIT"
+        },
+        {
+          "code": "ASX8221",
+          "description": "CÂMERA DE RÉ 2 EM 1 - 12V",
+          "unit": "UND"
+        },
+        {
+          "code": "ASX8222",
+          "description": "CÂMERA DE RÉ TARTARUGA - 12V",
+          "unit": "UND"
+        },
+        {
+          "code": "ASX8223",
+          "description": "RETROVISOR INTERNO COM CÂMERA - 12V",
+          "unit": "UND"
+        },
+        {
+          "code": "ASX8231",
+          "description": "VOLTÍMETRO DIGITAL - 3 VIAS - BIVOLT",
+          "unit": "UND"
+        },
+        {
+          "code": "ASX8232",
+          "description": "VOLTÍMETRO DIGITAL - 2 USB - BIVOLT",
+          "unit": "UND"
+        },
+        {
+          "code": "ASX8233",
+          "description": "TOMADA VEICULAR 2 USB - BIVOLT",
+          "unit": "UND"
+        },
+        {
+          "code": "ASX8234",
+          "description": "TOMADA VEICULAR 2 USB - SOBREPOR - BIVOLT",
+          "unit": "UND"
+        },
+        {
+          "code": "ASX8235",
+          "description": "TOMADA VEICULAR USB-C 3.0 - BIVOLT",
+          "unit": "UND"
+        },
+        {
+          "code": "ASX8301",
+          "description": "TIC TAC REDONDA - BIVOLT",
+          "unit": "UND"
+        },
+        {
+          "code": "ASX8302",
+          "description": "TIC TAC QUADRADA - BIVOLT",
+          "unit": "UND"
+        },
+        {
+          "code": "ASX8303",
+          "description": "TIC TAC QUADRADA - 3 ESTÁGIOS - BIVOLT",
+          "unit": "UND"
+        },
+        {
+          "code": "ASX8404",
+          "description": "CANCELLER LED H4 - BIVOLT",
+          "unit": "PAR"
+        },
+        {
+          "code": "ASX8406",
+          "description": "CANCELLER LED HB4 - BIVOLT",
+          "unit": "PAR"
+        },
+        {
+          "code": "ASX8407",
+          "description": "CANCELLER LED H7 - BIVOLT",
+          "unit": "PAR"
+        },
+        {
+          "code": "ASX8411",
+          "description": "CANCELLER LED H11 - BIVOLT",
+          "unit": "PAR"
+        },
+        {
+          "code": "ASX8420",
+          "description": "CONTROLADOR LED - BIVOLT",
+          "unit": "UND"
+        },
+        {
+          "code": "ASX8421",
+          "description": "CAMBUS T10 - BIVOLT",
+          "unit": "PAR"
+        },
+        {
+          "code": "ASX8422",
+          "description": "CAMBUS JEEP - LÂMPADA DIURNA - BIVOLT",
+          "unit": "PAR"
+        },
+        {
+          "code": "ASX8440",
+          "description": "MOSTRUÁRIO DE LÂMPADAS - BIVOLT",
+          "unit": "UND"
+        },
+        {
+          "code": "ASX8490",
+          "description": "DUST COVER",
+          "unit": "PAR"
+        },
+        {
+          "code": "ASX8496",
+          "description": "KIT CHICOTE 6.3 2 VIAS MACHO/FEMEA COM TERMINAIS - 7502 - CX02.7502",
+          "unit": "UND"
+        },
+        {
+          "code": "ASX8510",
+          "description": "PORTA FUSÍVEL MINI 1,50MM - CX02.7177",
+          "unit": "UND"
+        },
+        {
+          "code": "ASX8532",
+          "description": "TERMINAL ENCAIXE FEMEA 6,3MM COM TRAVA FIO 1,5 A 2,5",
+          "unit": "UND"
+        }
+      ]
+    },
+    {
+      "name": "SUPER LED",
+      "slug": "super-led",
+      "productCount": 9,
+      "products": [
+        {
+          "code": "ASX1101",
+          "description": "SUPER LED CSP H1 - 40W - 6.000 LUMENS - BIVOLT",
+          "unit": "KIT"
+        },
+        {
+          "code": "ASX1103",
+          "description": "SUPER LED CSP H3 - 40W - 6.000 LUMENS - BIVOLT",
+          "unit": "KIT"
+        },
+        {
+          "code": "ASX1104",
+          "description": "SUPER LED CSP H4 - 40W - 6.000 LUMENS - BIVOLT",
+          "unit": "KIT"
+        },
+        {
+          "code": "ASX1106",
+          "description": "SUPER LED CSP HB3/HB4 - 40W - 6.000 LUMENS - BIVOLT",
+          "unit": "KIT"
+        },
+        {
+          "code": "ASX1107",
+          "description": "SUPER LED CSP H7 - 40W - 6.000 LUMENS - BIVOLT",
+          "unit": "KIT"
+        },
+        {
+          "code": "ASX1111",
+          "description": "SUPER LED CSP H11 - 40W - 6.000 LUMENS - BIVOLT",
+          "unit": "KIT"
+        },
+        {
+          "code": "ASX1116",
+          "description": "SUPER LED CSP H16 - 40W - 6.000 LUMENS - BIVOLT",
+          "unit": "KIT"
+        },
+        {
+          "code": "ASX1127",
+          "description": "SUPER LED CSP H27 - 40W - 6.000 LUMENS - BIVOLT",
+          "unit": "KIT"
+        },
+        {
+          "code": "ASX7003",
+          "description": "SUPER LED M3 3D MOTO - 18W - 4.000 LUMENS - BIVOLT",
+          "unit": "UND"
+        }
+      ]
+    },
+    {
+      "name": "SUPORTE",
+      "slug": "suporte",
+      "productCount": 7,
+      "products": [
+        {
+          "code": "ASX4406",
+          "description": "SUPORTE FAROL REDONDO 7” - H4 ANGEL EYE",
+          "unit": "UND"
+        },
+        {
+          "code": "ASX4408",
+          "description": "SUPORTE VW CONSTELLATION - FAROL REDONDO 7” - H4 ANGEL EYE",
+          "unit": "UND"
+        },
+        {
+          "code": "ASX5250",
+          "description": "SUPORTE PARA LANTERNA LATERAL OVAL",
+          "unit": "UND"
+        },
+        {
+          "code": "ASX5260",
+          "description": "SUPORTE PARA LANTERNA LATERAL 3 LED 65MM",
+          "unit": "UND"
+        },
+        {
+          "code": "ASX5280",
+          "description": "SUPORTE PARA LANTERNA LATERAL 3 LED 85MM",
+          "unit": "UND"
+        },
+        {
+          "code": "ASX5300",
+          "description": "SUPORTE PARA LANTERNA TRASEIRA GUERRA",
+          "unit": "UND"
+        },
+        {
+          "code": "ASX5390",
+          "description": "SUPORTE PARA LANTERNA DE CAMINHÃO",
+          "unit": "UND"
+        }
+      ]
+    },
+    {
+      "name": "ULTRA LED",
+      "slug": "ultra-led",
+      "productCount": 40,
+      "products": [
+        {
+          "code": "ASX1001",
+          "description": "ULTRA LED CSP H1 - 70W - 10.000 LUMENS - BIVOLT",
+          "unit": "KIT"
+        },
+        {
+          "code": "ASX1003",
+          "description": "ULTRA LED CSP H3 - 70W - 10.000 LUMENS - BIVOLT",
+          "unit": "KIT"
+        },
+        {
+          "code": "ASX1004",
+          "description": "ULTRA LED CSP H4 - 70W - 10.000 LUMENS - BIVOLT",
+          "unit": "KIT"
+        },
+        {
+          "code": "ASX1006",
+          "description": "ULTRA LED CSP HB3/HB4 - 70W - 10.000 LUMENS - BIVOLT",
+          "unit": "KIT"
+        },
+        {
+          "code": "ASX1007",
+          "description": "ULTRA LED CSP H7 - 70W - 10.000 LUMENS - BIVOLT",
+          "unit": "KIT"
+        },
+        {
+          "code": "ASX1011",
+          "description": "ULTRA LED CSP H11 - 70W - 10.000 LUMENS - BIVOLT",
+          "unit": "KIT"
+        },
+        {
+          "code": "ASX1012",
+          "description": "ULTRA LED CSP HIR2 - 70W - 10.000 LUMENS - BIVOLT",
+          "unit": "KIT"
+        },
+        {
+          "code": "ASX1013",
+          "description": "ULTRA LED CSP H13 - 70W - 10.000 LUMENS - BIVOLT",
+          "unit": "KIT"
+        },
+        {
+          "code": "ASX1015",
+          "description": "ULTRA LED CSP H15 - 70W - 10.000 LUMENS - BIVOLT",
+          "unit": "KIT"
+        },
+        {
+          "code": "ASX1016",
+          "description": "ULTRA LED CSP H16 - 70W - 10.000 LUMENS - BIVOLT",
+          "unit": "KIT"
+        },
+        {
+          "code": "ASX1021",
+          "description": "ULTRA LED CSP D1S - 70W - 10.000 LUMENS - BIVOLT",
+          "unit": "KIT"
+        },
+        {
+          "code": "ASX1027",
+          "description": "ULTRA LED CSP H27 - 70W - 10.000 LUMENS - BIVOLT",
+          "unit": "KIT"
+        },
+        {
+          "code": "ASX1051",
+          "description": "ULTRA LED PLUS CSP H1 - 80W - 12.000 LUMENS - BIVOLT",
+          "unit": "KIT"
+        },
+        {
+          "code": "ASX1053",
+          "description": "ULTRA LED PLUS CSP H3 - 80W - 12.000 LUMENS - BIVOLT",
+          "unit": "KIT"
+        },
+        {
+          "code": "ASX1054",
+          "description": "ULTRA LED PLUS CSP H4 - 80W - 12.000 LUMENS - BIVOLT",
+          "unit": "KIT"
+        },
+        {
+          "code": "ASX1056",
+          "description": "ULTRA LED PLUS CSP HB3/HB4 - 80W - 12.000 LUMENS - BIVOLT",
+          "unit": "KIT"
+        },
+        {
+          "code": "ASX1057",
+          "description": "ULTRA LED PLUS CSP H7 - 80W - 12.000 LUMENS - BIVOLT",
+          "unit": "KIT"
+        },
+        {
+          "code": "ASX1061",
+          "description": "ULTRA LED PLUS CSP H11 - 80W - 12.000 LUMENS - BIVOLT",
+          "unit": "KIT"
+        },
+        {
+          "code": "ASX1066",
+          "description": "ULTRA LED PLUS CSP H16 - 80W - 12.000 LUMENS - BIVOLT",
+          "unit": "KIT"
+        },
+        {
+          "code": "ASX1067",
+          "description": "ULTRA LED PLUS CSP H27 - 80W - 12.000 LUMENS - BIVOLT",
+          "unit": "KIT"
+        },
+        {
+          "code": "ASX1081",
+          "description": "ULTRA LED PLATINUM CSP H1 - 90W - 15.000 LUMENS - BIVOLT",
+          "unit": "KIT"
+        },
+        {
+          "code": "ASX1083",
+          "description": "ULTRA LED PLATINUM CSP H3 - 90W - 15.000 LUMENS - BIVOLT",
+          "unit": "KIT"
+        },
+        {
+          "code": "ASX1084",
+          "description": "ULTRA LED PLATINUM CSP H4 - 90W - 15.000 LUMENS - BIVOLT",
+          "unit": "KIT"
+        },
+        {
+          "code": "ASX1086",
+          "description": "ULTRA LED PLATINUM CSP HB3/HB4 - 90W - 15.000 LUMENS - BIVOLT",
+          "unit": "KIT"
+        },
+        {
+          "code": "ASX1087",
+          "description": "ULTRA LED PLATINUM CSP H7 - 90W - 15.000 LUMENS - BIVOLT",
+          "unit": "KIT"
+        },
+        {
+          "code": "ASX1091",
+          "description": "ULTRA LED PLATINUM CSP H11 - 90W - 15.000 LUMENS - BIVOLT",
+          "unit": "KIT"
+        },
+        {
+          "code": "ASX1097",
+          "description": "ULTRA LED PLATINUM CSP H27 - 90W - 15.000 LUMENS - BIVOLT",
+          "unit": "KIT"
+        },
+        {
+          "code": "ASX1301",
+          "description": "ULTRA LED CSP H1 4300K - 70W - 10.000 LUMENS - BIVOLT",
+          "unit": "KIT"
+        },
+        {
+          "code": "ASX1303",
+          "description": "ULTRA LED CSP H3 4300K - 70W - 10.000 LUMENS - BIVOLT",
+          "unit": "KIT"
+        },
+        {
+          "code": "ASX1304",
+          "description": "ULTRA LED CSP H4 4300K - 70W - 10.000 LUMENS - BIVOLT",
+          "unit": "KIT"
+        },
+        {
+          "code": "ASX1306",
+          "description": "ULTRA LED CSP HB3/HB4 4300K - 70W - 10.000 LUMENS - BIVOLT",
+          "unit": "KIT"
+        },
+        {
+          "code": "ASX1307",
+          "description": "ULTRA LED CSP H7 4300K - 70W - 10.000 LUMENS - BIVOLT",
+          "unit": "KIT"
+        },
+        {
+          "code": "ASX1311",
+          "description": "ULTRA LED CSP H11 4300K - 70W - 10.000 LUMENS - BIVOLT",
+          "unit": "KIT"
+        },
+        {
+          "code": "ASX1316",
+          "description": "ULTRA LED CSP H16 4300K - 70W - 10.000 LUMENS - BIVOLT",
+          "unit": "KIT"
+        },
+        {
+          "code": "ASX1327",
+          "description": "ULTRA LED CSP H27 4300K - 70W - 10.000 LUMENS - BIVOLT",
+          "unit": "KIT"
+        },
+        {
+          "code": "ASX1401",
+          "description": "ULTRA LED CSP H1 DUAL COLOR - 70W - 10.000 LUMENS - BIVOLT",
+          "unit": "KIT"
+        },
+        {
+          "code": "ASX1404",
+          "description": "ULTRA LED CSP H4 DUAL COLOR - 70W - 10.000 LUMENS - BIVOLT",
+          "unit": "KIT"
+        },
+        {
+          "code": "ASX1406",
+          "description": "ULTRA LED CSP HB3/HB4 DUAL COLOR - 70W - 10.000 LUMENS - BIVOLT",
+          "unit": "KIT"
+        },
+        {
+          "code": "ASX1407",
+          "description": "ULTRA LED CSP H7 DUAL COLOR - 70W - 10.000 LUMENS - BIVOLT",
+          "unit": "KIT"
+        },
+        {
+          "code": "ASX1411",
+          "description": "ULTRA LED CSP H11 DUAL COLOR - 70W - 10.000 LUMENS - BIVOLT",
+          "unit": "KIT"
+        }
+      ]
+    }
+  ],
+  "totalProducts": 529
+}

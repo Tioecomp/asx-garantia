@@ -1,0 +1,74 @@
+[
+  {
+    "id": "PAR001",
+    "razaoSocial": "Auto Peças Estrela LTDA",
+    "nomeFantasia": "Auto Peças Estrela",
+    "cnpj": "12.345.678/0001-90",
+    "email": "contato@autopecasestrela.com.br",
+    "telefone": "(11) 3456-7890",
+    "endereco": {
+      "logradouro": "Av. Paulista",
+      "numero": "1000",
+      "complemento": "Sala 501",
+      "bairro": "Bela Vista",
+      "cidade": "São Paulo",
+      "uf": "SP",
+      "cep": "01310-100"
+    },
+    "senha": "123456"
+  },
+  {
+    "id": "PAR002",
+    "razaoSocial": "Distribuidora Farol Norte ME",
+    "nomeFantasia": "Farol Norte",
+    "cnpj": "98.765.432/0001-10",
+    "email": "vendas@farolnorte.com.br",
+    "telefone": "(21) 2345-6789",
+    "endereco": {
+      "logradouro": "Rua do Comércio",
+      "numero": "350",
+      "complemento": "Loja 2",
+      "bairro": "Centro",
+      "cidade": "Rio de Janeiro",
+      "uf": "RJ",
+      "cep": "20040-020"
+    },
+    "senha": "123456"
+  },
+  {
+    "id": "PAR003",
+    "razaoSocial": "LED Express Iluminação EIRELI",
+    "nomeFantasia": "LED Express",
+    "cnpj": "11.222.333/0001-44",
+    "email": "suporte@ledexpress.com.br",
+    "telefone": "(31) 9876-5432",
+    "endereco": {
+      "logradouro": "Av. Amazonas",
+      "numero": "2500",
+      "complemento": "",
+      "bairro": "Santo Agostinho",
+      "cidade": "Belo Horizonte",
+      "uf": "MG",
+      "cep": "30180-001"
+    },
+    "senha": "123456"
+  },
+  {
+    "id": "PAR004",
+    "razaoSocial": "Sul Acessórios Automotivos LTDA",
+    "nomeFantasia": "Sul Acessórios",
+    "cnpj": "55.666.777/0001-88",
+    "email": "compras@sulacessorios.com.br",
+    "telefone": "(51) 3333-4444",
+    "endereco": {
+      "logradouro": "Av. Assis Brasil",
+      "numero": "4200",
+      "complemento": "Bloco B",
+      "bairro": "Sarandi",
+      "cidade": "Porto Alegre",
+      "uf": "RS",
+      "cep": "91110-000"
+    },
+    "senha": "123456"
+  }
+]

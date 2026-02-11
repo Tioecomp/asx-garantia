@@ -1,0 +1,362 @@
+[
+    {
+        "id": "t001",
+        "protocol": "GAR-2026-10001",
+        "subject": "PRODUTO COM LEDS QUEIMADOS",
+        "status": "fechado",
+        "userId": "PAR001",
+        "items": [
+            {
+                "product": {
+                    "code": "ASX1001",
+                    "description": "LANTERNA TRASEIRA LED SCANIA S5 LADO DIREITO",
+                    "unit": "UN"
+                },
+                "quantity": 3
+            },
+            {
+                "product": {
+                    "code": "ASX1045",
+                    "description": "ULTRA LED CSP H7 6000K 12V 50W",
+                    "unit": "PAR"
+                },
+                "quantity": 2
+            }
+        ],
+        "messages": [
+            {
+                "id": "m001",
+                "author": "Auto Peças Estrela",
+                "role": "cliente",
+                "content": "PRODUTOS COM LEDS QUEIMADOS DENTRO DO PRAZO DE GARANTIA",
+                "createdAt": "2025-11-12T10:18:00",
+                "attachments": [
+                    {
+                        "name": "Video do WhatsApp.mp4",
+                        "type": "video",
+                        "url": "#"
+                    }
+                ]
+            },
+            {
+                "id": "m002",
+                "author": "Ana Silva",
+                "role": "atendente",
+                "content": "",
+                "createdAt": "2025-11-12T10:40:00",
+                "badge": "ANÁLISE INTERNA - Iniciado"
+            },
+            {
+                "id": "m003",
+                "author": "Ana Silva",
+                "role": "atendente",
+                "content": "Bom dia Jaqueline, tudo bem?\nDeseja prosseguir com a troca dos itens?",
+                "createdAt": "2025-11-12T10:43:00"
+            },
+            {
+                "id": "m004",
+                "author": "Auto Peças Estrela",
+                "role": "cliente",
+                "content": "Olá Bom dia.\n\nSim desejo prosseguir com a troca dos itens.",
+                "createdAt": "2025-11-13T08:22:00"
+            },
+            {
+                "id": "m005",
+                "author": "Ana Silva",
+                "role": "atendente",
+                "content": "Quantas unidades será feito a troca?",
+                "createdAt": "2025-11-13T09:20:00"
+            },
+            {
+                "id": "m006",
+                "author": "Auto Peças Estrela",
+                "role": "cliente",
+                "content": "Olá Boa Tarde, no total são 11 itens.",
+                "createdAt": "2025-11-17T15:43:00"
+            },
+            {
+                "id": "m007",
+                "author": "Ana Silva",
+                "role": "atendente",
+                "content": "Boa tarde!\nAguardo retorno para prosseguirmos.",
+                "createdAt": "2025-11-17T14:53:00"
+            },
+            {
+                "id": "m008",
+                "author": "Ana Silva",
+                "role": "atendente",
+                "content": "Bom dia.\nAguardo retorno para prosseguirmos com o atendimento.",
+                "createdAt": "2025-11-21T16:22:00"
+            },
+            {
+                "id": "m009",
+                "author": "Ana Silva",
+                "role": "atendente",
+                "content": "Bom dia,\nObrigada!",
+                "createdAt": "2025-11-19T12:03:00"
+            },
+            {
+                "id": "m010",
+                "author": "Ana Silva",
+                "role": "atendente",
+                "content": "",
+                "createdAt": "2025-11-26T11:46:00",
+                "badge": "ANÁLISE INTERNA - Finalizado"
+            },
+            {
+                "id": "m011",
+                "author": "Ana Silva",
+                "role": "atendente",
+                "content": "Estamos finalizando seu atendimento junto ao setor de pós venda e assistência técnica, devido a falta de retorno por parte do solicitante.\nChamado finalizado.",
+                "createdAt": "2025-11-26T11:46:00"
+            }
+        ],
+        "createdAt": "2025-11-12T10:18:00",
+        "closedAt": "2025-11-26T11:46:00"
+    },
+    {
+        "id": "t002",
+        "protocol": "GAR-2026-10002",
+        "subject": "Leds derreteram a lente do produto",
+        "status": "fechado",
+        "userId": "PAR001",
+        "items": [
+            {
+                "product": {
+                    "code": "ASX1089",
+                    "description": "ULTRA LED CSP H4 6000K 12V 50W",
+                    "unit": "PAR"
+                },
+                "quantity": 1
+            }
+        ],
+        "messages": [
+            {
+                "id": "m020",
+                "author": "Auto Peças Estrela",
+                "role": "cliente",
+                "content": "Boa tarde, os leds esquentaram demais e derreteram a lente do farol do veículo Fiat Strada.",
+                "createdAt": "2025-09-29T11:34:00",
+                "attachments": [
+                    {
+                        "name": "foto_defeito.jpg",
+                        "type": "image",
+                        "url": "#"
+                    }
+                ]
+            },
+            {
+                "id": "m021",
+                "author": "Ana Silva",
+                "role": "atendente",
+                "content": "Bom dia! Recebemos o chamado e já estamos analisando.",
+                "createdAt": "2025-09-30T08:15:00"
+            },
+            {
+                "id": "m022",
+                "author": "Ana Silva",
+                "role": "atendente",
+                "content": "Após análise interna, identificamos que o modelo é compatível porém precisa de verificação do farol. Vamos encaminhar a troca.",
+                "createdAt": "2025-10-02T14:30:00"
+            },
+            {
+                "id": "m023",
+                "author": "Ana Silva",
+                "role": "atendente",
+                "content": "Troca autorizada. Produto enviado.",
+                "createdAt": "2025-10-05T10:00:00",
+                "badge": "ANÁLISE INTERNA - Finalizado"
+            }
+        ],
+        "createdAt": "2025-09-29T11:34:00",
+        "closedAt": "2025-10-05T10:00:00"
+    },
+    {
+        "id": "t003",
+        "protocol": "GAR-2026-10003",
+        "subject": "PRODUTO VEIO COM CRISTAIS QUEBRADOS",
+        "status": "fechado",
+        "userId": "PAR002",
+        "items": [
+            {
+                "product": {
+                    "code": "ASX1015",
+                    "description": "LANTERNA TRASEIRA LED MB ACTROS LADO ESQUERDO",
+                    "unit": "UN"
+                },
+                "quantity": 5
+            }
+        ],
+        "messages": [
+            {
+                "id": "m030",
+                "author": "Farol Norte",
+                "role": "cliente",
+                "content": "Produtos chegaram com cristais quebrados na embalagem. Segue fotos.",
+                "createdAt": "2025-09-08T17:41:00",
+                "attachments": [
+                    {
+                        "name": "cristal_1.jpg",
+                        "type": "image",
+                        "url": "#"
+                    },
+                    {
+                        "name": "cristal_2.jpg",
+                        "type": "image",
+                        "url": "#"
+                    }
+                ]
+            },
+            {
+                "id": "m031",
+                "author": "Ana Silva",
+                "role": "atendente",
+                "content": "Boa tarde, recebemos as fotos. Vamos abrir análise interna.",
+                "createdAt": "2025-09-09T08:30:00",
+                "badge": "ANÁLISE INTERNA - Iniciado"
+            },
+            {
+                "id": "m032",
+                "author": "Ana Silva",
+                "role": "atendente",
+                "content": "Reenvio autorizado. Os 5 produtos serão enviados novamente.",
+                "createdAt": "2025-09-12T15:00:00",
+                "badge": "ANÁLISE INTERNA - Finalizado"
+            }
+        ],
+        "createdAt": "2025-09-08T17:41:00",
+        "closedAt": "2025-09-12T15:00:00"
+    },
+    {
+        "id": "t004",
+        "protocol": "GAR-2026-10004",
+        "subject": "PRODUTOS COM DEFEITO - LÂMPADAS NÃO ACENDEM",
+        "status": "aberto",
+        "userId": "PAR001",
+        "items": [
+            {
+                "product": {
+                    "code": "ASX1200",
+                    "description": "LÂMPADA T10 5 LEDS SMD 5050 BRANCA 12V",
+                    "unit": "UN"
+                },
+                "quantity": 20
+            },
+            {
+                "product": {
+                    "code": "ASX1210",
+                    "description": "LÂMPADA T10 9 LEDS SMD 3014 BRANCA 12V",
+                    "unit": "UN"
+                },
+                "quantity": 10
+            }
+        ],
+        "messages": [
+            {
+                "id": "m040",
+                "author": "Auto Peças Estrela",
+                "role": "cliente",
+                "content": "Bom dia, recebemos um lote de lâmpadas T10 e várias não estão funcionando. Ao instalar no veículo, não acendem.",
+                "createdAt": "2026-02-05T09:30:00"
+            },
+            {
+                "id": "m041",
+                "author": "Ana Silva",
+                "role": "atendente",
+                "content": "Bom dia! Recebemos o chamado. Poderia enviar fotos ou vídeo mostrando o defeito?",
+                "createdAt": "2026-02-05T10:15:00"
+            },
+            {
+                "id": "m042",
+                "author": "Auto Peças Estrela",
+                "role": "cliente",
+                "content": "Segue o vídeo mostrando as lâmpadas que não funcionam.",
+                "createdAt": "2026-02-05T14:20:00",
+                "attachments": [
+                    {
+                        "name": "video_lampadas.mp4",
+                        "type": "video",
+                        "url": "#"
+                    }
+                ]
+            },
+            {
+                "id": "m043",
+                "author": "Ana Silva",
+                "role": "atendente",
+                "content": "Recebemos o vídeo. Estamos abrindo análise interna para verificação.",
+                "createdAt": "2026-02-06T08:30:00",
+                "badge": "ANÁLISE INTERNA - Iniciado"
+            }
+        ],
+        "createdAt": "2026-02-05T09:30:00"
+    },
+    {
+        "id": "t005",
+        "protocol": "GAR-2026-10005",
+        "subject": "GIROLED COM MAL CONTATO",
+        "status": "aberto",
+        "userId": "PAR003",
+        "items": [
+            {
+                "product": {
+                    "code": "ASX1300",
+                    "description": "GIROLED 24 LED ÂMBAR 12/24V IMANTADO",
+                    "unit": "UN"
+                },
+                "quantity": 2
+            }
+        ],
+        "messages": [
+            {
+                "id": "m050",
+                "author": "LED Express",
+                "role": "cliente",
+                "content": "Os giroleds apresentam mal contato intermitente. Já testamos em dois veículos diferentes.",
+                "createdAt": "2026-02-08T11:00:00"
+            },
+            {
+                "id": "m051",
+                "author": "Ana Silva",
+                "role": "atendente",
+                "content": "Bom dia! Poderia informar se o problema é no conector ou no corpo do produto?",
+                "createdAt": "2026-02-08T14:30:00"
+            }
+        ],
+        "createdAt": "2026-02-08T11:00:00"
+    },
+    {
+        "id": "t006",
+        "protocol": "GAR-2026-10006",
+        "subject": "CHICOTE INCOMPATÍVEL COM VEÍCULO",
+        "status": "aberto",
+        "userId": "PAR004",
+        "items": [
+            {
+                "product": {
+                    "code": "ASX1400",
+                    "description": "CHICOTE P/ LANTERNA TRASEIRA MB ACTROS",
+                    "unit": "UN"
+                },
+                "quantity": 4
+            }
+        ],
+        "messages": [
+            {
+                "id": "m060",
+                "author": "Sul Acessórios",
+                "role": "cliente",
+                "content": "Os chicotes não são compatíveis com o MB Actros 2024. O conector é diferente do descrito no catálogo.",
+                "createdAt": "2026-02-10T08:45:00",
+                "attachments": [
+                    {
+                        "name": "chicote_comparacao.jpg",
+                        "type": "image",
+                        "url": "#"
+                    }
+                ]
+            }
+        ],
+        "createdAt": "2026-02-10T08:45:00"
+    }
+]
